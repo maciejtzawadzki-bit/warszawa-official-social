@@ -2,6 +2,41 @@
 
 Najnowszy na górze. Liczby z Instagram Graph API (`node tools/stats.mjs --write`).
 
+## 2026-11-23 – 2026-11-30
+
+Obserwujący: **6992** (+1 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 2, NON_FOLLOWER 4), postów łącznie 256.
+
+| Konto, ostatnie dni | wartość |
+|---|---|
+| zasięg (konta) | 217 |
+| wyświetlenia | 769 |
+| konta zaangażowane | 7 |
+| interakcje | 13 |
+| wejścia na profil | 19 |
+
+| data | typ | początek opisu | ❤️ | 💬 | zapisy | udost. | zasięg | ER | post |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-26 | carousel_album | Co u mnie w weekend? Falstaff, ikaty i berlińskie  | 2 | 0 | 0 | 0 | 80 | 0,03% | [link](https://www.instagram.com/p/DgNmxhHIX_D/) |
+| 2026-11-24 | carousel_album | Mikołajki z biletem w kieszeni 🎁 | 1 | 0 | 0 | 0 | 66 | 0,01% | [link](https://www.instagram.com/p/DgIdJLDDD9I/) |
+| 2026-11-23 | carousel_album | Ikaty z Azji, wilanowski pałac i darmowy wtorek 🧵 | 3 | 1 | 1 | 2 | 133 | 0,06% | [link](https://www.instagram.com/p/DgFIRZjFBT2/) |
+| 2026-11-19 ↺ | carousel_album | Co u mnie w weekend? Jarmark pod Pałacem i Brahms  | 4 | 1 | 0 | 0 | 263 | 0,07% | [link](https://www.instagram.com/p/Df7lOPclw0F/) |
+| 2026-11-17 ↺ | carousel_album | Brat Pinokia i król od czarów 🎭 | 4 | 1 | 0 | 1 | 164 | 0,07% | [link](https://www.instagram.com/p/Df2bl9Hm-uX/) |
+| 2026-11-16 ↺ | image | 86 lat temu zamknięto mur getta 🕯 | 1 | 0 | 0 | 0 | 114 | 0,01% | [link](https://www.instagram.com/p/DfzGsGNHfGS/) |
+| 2026-11-13 ↺ | image | Ostatni raz „Bolero” w Teatrze Wielkim w tej serii | 3 | 0 | 0 | 0 | 137 | 0,04% | [link](https://www.instagram.com/p/DfrYY88l1Bs/) |
+| 2026-11-13 ↺ | rolka | Pięć pomysłów na weekend 14–15.11 🎨 | 2 | 0 | 0 | 0 | 60 | 0,03% | [link](https://www.instagram.com/reel/DfrTkmUI8q0/) |
+| 2026-11-12 ↺ | carousel_album | Co u mnie w weekend? Bracia Jussen, Händel i japoń | 6 | 0 | 1 | 3 | 253 | 0,09% | [link](https://www.instagram.com/p/DfpjwM7F64x/) |
+| 2026-11-11 ↺ | carousel_album | Mały król i skarpetki detektywi 🧦 | 3 | 1 | 0 | 0 | 107 | 0,06% | [link](https://www.instagram.com/p/DfmO8Gql1fU/) |
+| 2026-11-11 ↺ | carousel_album | Noblistka w Koperniku i druk na królewskiej prasie | 2 | 0 | 0 | 0 | 140 | 0,03% | [link](https://www.instagram.com/p/DfmO4S7HNst/) |
+| 2026-11-11 ↺ | carousel_album | 108 lat niepodległości i trzy miejsca, w których ś | 3 | 0 | 0 | 0 | 239 | 0,04% | [link](https://www.instagram.com/p/DfmHOXvDa02/) |
+
+Publiczność zaangażowana: niedostępna (Instagram pokazuje ją od 100 zaangażowanych osób).
+
+Tabela postów obejmuje 21 dni, liczby narastające: ↺ post sprzed tego tygodnia (zmierzony ponownie), ⏳ post młodszy niż doba (liczby jeszcze rosną).
+
+ER = (polubienia + komentarze) / obserwujący. Wnioski dopisz pod tabelą, oddzielając je od liczb.
+
+**Wnioski** (wniosek, nie liczba): najsłabszy tydzień od startu: zasięg konta 217 kont (475 tydzień wcześniej), a czwartkowa karuzela „Weekend u mnie” 26.11 dotarła tylko do 80 kont, trzy razy mniej niż karuzele weekendowe z 12 i 19.11 (253–263); najlepiej wypadła poniedziałkowa „Za darmo” 23.11 (zasięg 133, 1 zapis, 2 udostępnienia), co znów pokazuje, że darmowe i listowe treści ludzie zachowują. Hipotezy, bez dowodu w danych: posty z 24 i 26.11 są młode i jeszcze rosną, a w tygodniu nie wyszła żadna rolka (rolek z 20 i 27.11 nie ma w danych), więc konto nie dostało ruchu od nieobserwujących. Wniosek dla planu: lista „cały grudzień” 30.11 jest testem formatu z zapisami; rolki z piątku warto publikować, bo to jedyne źródło nowych odbiorców obok współautorstw.
+
 ## 2026-11-16 – 2026-11-23
 
 Obserwujący: **6991** (-5 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 3, NON_FOLLOWER 5), postów łącznie 250.
