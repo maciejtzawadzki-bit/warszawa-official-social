@@ -1,5 +1,5 @@
 {
-  "zaktualizowano": "2026-12-01T17:08:11.500Z",
+  "zaktualizowano": "2026-12-02T06:58:53.513Z",
   "posty": [
     {
       "id": "2026-10-15-wrocilam",
@@ -335,11 +335,7 @@
       "status": "published",
       "naglowek": "Mikołajki z biletem w kieszeni 🎁",
       "podpis": "Mikołajki z biletem w kieszeni 🎁\n\n🎻 „Grudniowe zagadki”, mikołajkowy koncert z lisem FeNkiem, Warszawską Orkiestrą Smyczkową i chórem Voci di Bambini w Filharmonii Narodowej, ul. Jasna 5: nd. 6.12, 11:00 dla 3–6 lat i 14:00 dla 7–12 lat, 40–45 zł @warsawphil\n\n🪆 „Dziadek do orzechów” w Teatrze Baj, ul. Jagiellońska 28: nd. 6.12, 11:00 i 13:00, 65 minut, 49 zł, od 7 lat @teatrbaj\n\n🎅 „Prawdziwa historia świętego Mikołaja”, rodzinne zajęcia w Muzeum Narodowym, Al. Jerozolimskie 3: nd. 6.12, 10:15, 80 minut, dziecko 25 zł, każde kolejne 10 zł, dorosły 25 zł, dla dzieci w wieku szkolnym z opiekunem; sprzedaż rusza dziś, miejsc jest niewiele @nationalmuseuminwarsaw\n\nMikołaj w tym roku woli bilety niż skarpety.\n\nFor families on 6 December: a Christmas concert at the Philharmonic, „The Nutcracker” at Teatr Baj and a St Nicholas workshop at the National Museum, with tickets on sale now.\n\n#warszawa #warszawaofficial",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-11-24-z-dzieckiem-01-26e50e77.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-11-24-z-dzieckiem-02-2d8dd6d1.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-11-24-z-dzieckiem-03-415abbba.jpg"
-      ],
+      "obrazy": [],
       "permalink": "https://www.instagram.com/p/DgIdJLDDD9I/",
       "uwagi": []
     },
@@ -484,6 +480,24 @@
         "pozycja bez @organizatora: „Opowieść wigilijna” Teatru Eden w cykl…",
         "slajd 6: grafika bez podpisu autora albo oznaczenia"
       ]
+    },
+    {
+      "id": "2026-12-14-za-darmo",
+      "date": "2026-12-14",
+      "time": "11:00",
+      "type": "carousel",
+      "rubric": "Za darmo",
+      "status": "planned",
+      "naglowek": "Tomasz Raczek, filc i kolędy na Saskiej Kępie, wszystko bez biletu 🎶",
+      "podpis": "Tomasz Raczek, filc i kolędy na Saskiej Kępie, wszystko bez biletu 🎶\n\n🐾 „Ciało, którego nie chcemy widzieć”: Tomasz Raczek i Dorota Sumińska o tym, jak kultura uczy nas patrzeć na zwierzęta, w cyklu PięknoPole Żoliborskiego Domu Kultury, Fort Sokolnickiego, ul. Czarnieckiego 51: pon. 14.12, 18:30–20:00, wstęp wolny bez zapisów @zoliborski.dom.kultury\n\n🧶 „Tworzymy filcowe broszki”, warsztaty dla kilku pokoleń naraz w WCK Filia Murowanka, ul. Płowiecka 77: pt. 18.12, 17:30, za darmo, liczba miejsc ograniczona, zapisy w WCK @wawerskiecentrumkultury\n\n🎶 Kolędy i pastorałki chóru Endorfina w Promie Kultury Saska Kępa, ul. Brukselska 23: sob. 19.12, 17:00, wstęp wolny @promkultury\n\nŚwięta coraz bliżej, a ja wciąż nie wydałam ani złotówki na kulturę.\n\nFree in Warsaw this week: Tomasz Raczek and Dorota Sumińska on animals in culture, a family felt brooch workshop in Wawer and a carol concert on Saska Kępa.\n\n#warszawa #warszawaofficial",
+      "obrazy": [
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-14-za-darmo-01-7cf995c0.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-14-za-darmo-02-82c9a917.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-14-za-darmo-03-cedc9666.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-14-za-darmo-04-4674bdc8.jpg"
+      ],
+      "permalink": null,
+      "uwagi": []
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-14-za-darmo",
+  "date": "2026-12-14",
+  "time": "11:00",
+  "type": "carousel",
+  "status": "planned",
+  "rubric": "Za darmo",
+  "research": "research/2026-12-02.md",
+  "source": [
+    "https://zoliborskidomkultury.pl/fort-sokolnickiego/wydarzenia/cialo-ktorego-nie-chcemy-widziec-spotkanie-tomasza-raczka-z-dorota-suminska/2026-12-14/",
+    "https://www.wck-wawer.pl/wck-murowanka/aktualnosci/archiwum-2026/tworzymy-filcowe-broszki",
+    "https://promkultury.pl/wydarzenie/koncert-choru-endorfina/"
+  ],
+  "tags": ["@zoliborski.dom.kultury", "@wawerskiecentrumkultury", "@promkultury"],
+  "collab": ["@promkultury", "@zoliborski.dom.kultury", "@wawerskiecentrumkultury"],
+  "slides": [
+    { "layout": "cover", "image": "media/zrodla/2026-12-14-endorfina.jpg", "tags": ["@promkultury"], "num": "3", "title": "rzeczy\nza darmo\nw Warszawie\n14–19.12" },
+    { "layout": "repost", "ig": "@zoliborski.dom.kultury/DgXSpftDAhL#3", "credit": "@zoliborski.dom.kultury", "tags": ["@zoliborski.dom.kultury"], "title": "Raczek i Sumińska o zwierzętach", "sub": "pon. 14.12, 18:30 · Fort Sokolnickiego · wstęp wolny" },
+    { "layout": "repost", "image": "media/zrodla/2026-12-14-broszki.jpg", "credit": "@wawerskiecentrumkultury", "tags": ["@wawerskiecentrumkultury"], "title": "filcowe broszki dla całych rodzin", "sub": "pt. 18.12, 17:30 · WCK Murowanka · za darmo, zapisy" },
+    { "layout": "repost", "image": "media/zrodla/2026-12-14-endorfina.jpg", "credit": "@promkultury", "tags": ["@promkultury"], "title": "kolędy i pastorałki chóru Endorfina", "sub": "sob. 19.12, 17:00 · Prom Kultury · wstęp wolny" }
+  ],
+  "caption": "Tomasz Raczek, filc i kolędy na Saskiej Kępie, wszystko bez biletu 🎶\n\n🐾 „Ciało, którego nie chcemy widzieć”: Tomasz Raczek i Dorota Sumińska o tym, jak kultura uczy nas patrzeć na zwierzęta, w cyklu PięknoPole Żoliborskiego Domu Kultury, Fort Sokolnickiego, ul. Czarnieckiego 51: pon. 14.12, 18:30–20:00, wstęp wolny bez zapisów @zoliborski.dom.kultury\n\n🧶 „Tworzymy filcowe broszki”, warsztaty dla kilku pokoleń naraz w WCK Filia Murowanka, ul. Płowiecka 77: pt. 18.12, 17:30, za darmo, liczba miejsc ograniczona, zapisy w WCK @wawerskiecentrumkultury\n\n🎶 Kolędy i pastorałki chóru Endorfina w Promie Kultury Saska Kępa, ul. Brukselska 23: sob. 19.12, 17:00, wstęp wolny @promkultury\n\nŚwięta coraz bliżej, a ja wciąż nie wydałam ani złotówki na kulturę.\n\nFree in Warsaw this week: Tomasz Raczek and Dorota Sumińska on animals in culture, a family felt brooch workshop in Wawer and a carol concert on Saska Kępa.\n\n#warszawa #warszawaofficial"
+}
