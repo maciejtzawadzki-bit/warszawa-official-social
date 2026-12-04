@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-04-3-pomysly-na-weekend",
+  "date": "2026-12-04",
+  "type": "reel",
+  "rubric": "Weekend u mnie",
+  "research": "research/2026-12-04.md",
+  "source": [
+    "https://domsztuki.art.pl/wydarzenia/58-apetyt-na-czeresnie-40lecie-teatru-za-dalekiego",
+    "https://kulturawilanow.pl/events/mikolajki-z-kuznia-artystyczna-koncert-tancow-polskich/",
+    "https://sdk.waw.pl/wydarzenia/rodzaj-wydarzenia/projekty/mikolajkowa-sobota-w-sluzewskim-domu-kultury-2"
+  ],
+  "tags": [
+    "@dom.sztuki.ursynow",
+    "@centrumkulturywilanow",
+    "@sluzewski_domkultury"
+  ],
+  "slides": [
+    {
+      "layout": "place",
+      "image": "https://sdk.waw.pl/images/wydarzenia/12-2026/Joszko-wwwKozy.jpg",
+      "title": "3 pomysły\nna weekend",
+      "sub": "5–6.12"
+    },
+    {
+      "layout": "place",
+      "ig": "@dom.sztuki.ursynow/DgIHqrMAnVN",
+      "title": "Osiecka na 40 lat Teatru Za Dalekiego",
+      "sub": "sob. 16:00 · Dom Sztuki, Ursynów · wejściówki"
+    },
+    {
+      "layout": "place",
+      "image": "https://kulturawilanow.pl/wp-content/uploads/2026/11/Kuznia_Artystyczna_26lat.jpg",
+      "title": "polonez i oberek w Oranżerii Wilanowa",
+      "sub": "sob. 18:00 · Pałac w Wilanowie · wejściówki"
+    },
+    {
+      "layout": "place",
+      "image": "https://sdk.waw.pl/images/wydarzenia/12-2026/Joszko-wwwKozy.jpg",
+      "title": "Mikołajki z kolędami Joszka Brody",
+      "sub": "nd. 12:00–17:00 · Bacha 15 · za darmo"
+    }
+  ],
+  "caption": "Trzy pomysły na weekend 5–6.12 🎄\n\n🍒 „Apetyt na czereśnie” Osieckiej na 40-lecie Teatru Za Dalekiego w Domu Sztuki, Wiolinowa 14: sob. 16:00, bezpłatne wejściówki w kasie kina @dom.sztuki.ursynow\n\n💃 Mikołajki z Kuźnią Artystyczną, koncert tańców polskich w Oranżerii Muzeum Pałacu w Wilanowie: sob. 18:00, bezpłatne wejściówki w CK Wilanów @centrumkulturywilanow\n\n🎅 Mikołajki w Służewskim DK, Bacha 15: nd. od 12:00 warsztaty, 15:00 kolędy z Joszkiem Brodą, 16:30 Mikołaj, za darmo @sluzewski_domkultury\n\nThis weekend in Warsaw: Osiecka songs in Ursynów, Polish dances in Wilanów and free St Nicholas fun in Mokotów.\n\n#warszawa #warszawaofficial"
+}
