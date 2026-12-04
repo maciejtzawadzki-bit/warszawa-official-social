@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-15-z-dzieckiem",
+  "date": "2026-12-15",
+  "time": "18:00",
+  "type": "carousel",
+  "status": "planned",
+  "rubric": "Z dzieckiem",
+  "research": "research/2026-12-04.md",
+  "source": [
+    "https://zoliborskidomkultury.pl/prochownia/wydarzenia/ziemskie-rzeczy-podlazniczka-z-lasu/2026-12-18/",
+    "https://muzhp.pl/kino-film/historanki-z-zimowym-misiem-uszatkiem",
+    "https://sdk.waw.pl/wydarzenia/rodzaj-wydarzenia/kino/pikkuli-i-swiateczny-renifer-dobre-kino-po-sasiedzku"
+  ],
+  "tags": ["@zoliborski.dom.kultury", "@muzeumhistoriipolski", "@sluzewski_domkultury"],
+  "collab": ["@sluzewski_domkultury", "@zoliborski.dom.kultury", "@muzeumhistoriipolski"],
+  "slides": [
+    { "layout": "cover", "image": "media/zrodla/2026-12-15-uszatek.jpg", "tags": ["@muzeumhistoriipolski"], "num": "3", "title": "pomysły\nz dzieckiem\nprzed Wigilią\n18–20.12" },
+    { "layout": "repost", "image": "media/zrodla/2026-12-15-podlazniczka.jpg", "credit": "@zoliborski.dom.kultury", "tags": ["@zoliborski.dom.kultury"], "title": "podłaźniczka z gałązek i szyszek", "sub": "pt. 18.12, 18:00 · Prochownia Południowa · 40 zł" },
+    { "layout": "repost", "image": "media/zrodla/2026-12-15-uszatek.jpg", "credit": "@muzeumhistoriipolski", "tags": ["@muzeumhistoriipolski"], "title": "zimowy Miś Uszatek i warsztaty", "sub": "nd. 20.12, 11:00 · Cytadela · 20–25 zł" },
+    { "layout": "repost", "image": "media/zrodla/2026-12-15-pikkuli.jpg", "credit": "@sluzewski_domkultury", "tags": ["@sluzewski_domkultury"], "title": "świąteczny renifer w kinie na Służewie", "sub": "nd. 20.12, 17:00 · Bacha 15 · 11 zł" }
+  ],
+  "caption": "Podłaźniczka, Miś Uszatek i renifer: ostatni weekend przed Wigilią 🦌\n\n🌲 „Ziemskie rzeczy: Podłaźniczka z lasu”, warsztaty robienia dawnej ozdoby z gałązek i szyszek w Prochowni Południowej Żoliborskiego Domu Kultury, ul. Czarnieckiego 51: pt. 18.12, 18:00–20:00, dla każdego, 40 zł, zapisy od śr. 9.12, 12:00 @zoliborski.dom.kultury\n\n🧸 „Historanki z zimowym Misiem Uszatkiem”: 50 minut zimowych bajek i 40 minut warsztatów w Muzeum Historii Polski na Cytadeli, ul. Gwardii 1: nd. 20.12, 11:00, 25 zł, ulgowy 20 zł, dzieci do 3 lat bez biletu @muzeumhistoriipolski\n\n🦌 „Pikkuli i Świąteczny Renifer” w cyklu „Dobre kino po sąsiedzku” w Służewskim Domu Kultury, ul. Bacha 15: nd. 20.12, 17:00, od 4 lat, 11 zł @sluzewski_domkultury\n\nNa podłaźniczkę zapisy ruszają w środę w południe, potem już tylko gałązki z choinki.\n\nWith kids in Warsaw before Christmas: an old-Polish straw-and-branch decoration workshop in Żoliborz, winter cartoons and crafts at the Museum of Polish History and a Christmas reindeer film in Mokotów.\n\n#warszawa #warszawaofficial"
+}
