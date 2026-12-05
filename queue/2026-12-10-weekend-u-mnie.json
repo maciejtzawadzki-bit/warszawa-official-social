@@ -5,25 +5,81 @@
   "type": "carousel",
   "status": "planned",
   "rubric": "Weekend u mnie",
-  "research": "research/2026-11-30.md",
+  "research": "research/2026-12-05.md",
   "source": [
     "https://legia.com/articles/trwa-otwarta-sprzedaz-biletow-na-mecz-z-pogonia-szczecin-wszyscy-na-l3",
     "https://bilety.legia.com/Stadium/Index?eventId=8016",
     "https://ckursus.pl/repertuar/niedzielne-popoludnie-z-teatrem-dla-dzieci-teatr-jumaja-zimowe-przygody-balwanka-franka/",
     "https://ckursus.pl/repertuar/warsztaty-bozonarodzeniowe-dla-dzieci/",
-    "https://pardontotu.pl/",
     "https://teatrguliwer.pl/spektakl/jasniej-gwiazda-ktora-nie-chciala-byc-pierwsza/",
-    "https://dobremiejsce.org/niedzielne-bajeczki-teatr-eden-2/"
+    "https://dobremiejsce.org/niedzielne-bajeczki-teatr-eden-2/",
+    "https://dkpraga.pl/wydarzenia/koncert-mikromusic-acoustic-trio/"
   ],
-  "tags": ["@legiawarszawa", "@centrumkulturyursus", "@pardontotu", "@teatrguliwer"],
-  "collab": ["@centrumkulturyursus", "@pardontotu", "@teatrguliwer"],
+  "tags": [
+    "@legiawarszawa",
+    "@centrumkulturyursus",
+    "@teatrguliwer"
+  ],
+  "collab": [
+    "@centrumkulturyursus",
+    "@teatrguliwer"
+  ],
   "slides": [
-    { "layout": "cover", "image": "media/zrodla/2026-12-10-guliwer.jpg", "tags": ["@teatrguliwer"], "num": "5", "title": "pomysłów\nna weekend\nw Warszawie\n11–13.12" },
-    { "layout": "repost", "ig": "@legiawarszawa/DgV8p9DkUcb#1", "credit": "@legiawarszawa", "tags": ["@legiawarszawa"], "title": "Legia z Pogonią przy Łazienkowskiej", "sub": "pt. 20:30 · Łazienkowska 3 · rodzinny 45–100 zł" },
-    { "layout": "repost", "image": "media/zrodla/2026-12-10-ursus.jpg", "credit": "@centrumkulturyursus", "tags": ["@centrumkulturyursus"], "title": "bałwanek i ozdoby choinkowe w Ursusie", "sub": "nd. 12:30 i 13:30 · Traktorzystów 20 · 30 zł / za darmo" },
-    { "layout": "repost", "image": "media/zrodla/2026-12-10-pardon.jpg", "credit": "@pardontotu", "tags": ["@pardontotu"], "title": "Rogiński gra Coltrane’a z Przybysz", "sub": "nd. 20:30 · Pardon, To Tu · 59–69 zł" },
-    { "layout": "repost", "image": "media/zrodla/2026-12-10-guliwer.jpg", "credit": "@teatrguliwer", "tags": ["@teatrguliwer"], "title": "świąteczna gwiazda w Teatrze Guliwer", "sub": "sob. 17:00, nd. 11:00 i 13:00 · Różana 16 · 45–55 zł" },
-    { "layout": "repost", "image": "media/zrodla/2026-12-10-eden.jpg", "credit": "Teatr Eden · Dobre Miejsce", "tags": [], "title": "Opowieść wigilijna na Bielanach", "sub": "nd. 12:30 · Dewajtis 3 · wejściówki" }
+    {
+      "layout": "cover",
+      "image": "media/zrodla/2026-12-10-guliwer.jpg",
+      "tags": [
+        "@teatrguliwer"
+      ],
+      "num": "5",
+      "title": "pomysłów\nna weekend\nw Warszawie\n11–13.12"
+    },
+    {
+      "layout": "repost",
+      "ig": "@legiawarszawa/DgV8p9DkUcb#1",
+      "credit": "@legiawarszawa",
+      "tags": [
+        "@legiawarszawa"
+      ],
+      "title": "Legia z Pogonią przy Łazienkowskiej",
+      "sub": "pt. 20:30 · Łazienkowska 3 · rodzinny 45–100 zł"
+    },
+    {
+      "layout": "repost",
+      "image": "media/zrodla/2026-12-10-ursus.jpg",
+      "credit": "@centrumkulturyursus",
+      "tags": [
+        "@centrumkulturyursus"
+      ],
+      "title": "bałwanek i ozdoby choinkowe w Ursusie",
+      "sub": "nd. 12:30 i 13:30 · Traktorzystów 20 · 30 zł / za darmo"
+    },
+    {
+      "layout": "repost",
+      "image": "media/zrodla/2026-12-10-mikromusic.jpg",
+      "credit": "Dom Kultury Praga",
+      "tags": [],
+      "title": "Mikromusic akustycznie w Pałacyku",
+      "sub": "sob. 12.12, 19:00 · Strzelecka 11/13 · 40 zł"
+    },
+    {
+      "layout": "repost",
+      "image": "media/zrodla/2026-12-10-guliwer.jpg",
+      "credit": "@teatrguliwer",
+      "tags": [
+        "@teatrguliwer"
+      ],
+      "title": "świąteczna gwiazda w Teatrze Guliwer",
+      "sub": "nd. 11:00 i 13:00 (sob. ostatnie miejsca) · 45–55 zł"
+    },
+    {
+      "layout": "repost",
+      "image": "media/zrodla/2026-12-10-eden.jpg",
+      "credit": "Teatr Eden · Dobre Miejsce",
+      "tags": [],
+      "title": "Opowieść wigilijna na Bielanach",
+      "sub": "nd. 12:30 · Dewajtis 3 · wejściówki"
+    }
   ],
-  "caption": "Co u mnie w weekend? Legia pod reflektorami i Coltrane z Przybysz ⚽\n\n⚽ Legia Warszawa – Pogoń Szczecin przy Łazienkowskiej 3: pt. 11.12, 20:30, sektor rodzinny 100 zł, ulgowy 85 zł, dziecko do 13 lat 45 zł (wejście C1 od Czerniakowskiej), pozostałe strefy 85–145 zł. Paprykarz niech zostanie w Szczecinie, u mnie grzaniec @legiawarszawa\n\n⛄ Niedziela w Centrum Kultury Ursus, Portiernia, ul. Traktorzystów 20: nd. 13.12, 12:30 „Zimowe przygody Bałwanka Franka” Teatru Jumaja (od 3 lat, 30 zł), 13:30–15:00 warsztaty bożonarodzeniowe dla dzieci, wstęp wolny na wejściówki z Biletyny @centrumkulturyursus\n\n🎷 Raphael Rogiński gra Coltrane’a i Langstona Hughesa, gościnnie Natalia Przybysz, Pardon, To Tu, al. Armii Ludowej 14: nd. 13.12, 20:30, 59 zł w przedsprzedaży, 69 zł w dniu koncertu @pardontotu\n\n⭐ „jaśniej! gwiazda, która nie chciała być pierwsza” w Teatrze Guliwer, ul. Różana 16: sob. 12.12, 17:00, nd. 13.12, 11:00 i 13:00 (z audiodeskrypcją), od 5 lat, 45–55 zł @teatrguliwer\n\n🕯 „Opowieść wigilijna” Teatru Eden w cyklu Niedzielne Bajeczki, aula Dobrego Miejsca, ul. Dewajtis 3: nd. 13.12, 12:30, bezpłatne wejściówki online od sob. 5.12, 8:00\n\nPiłka w piątek, jazz w niedzielę wieczorem, a dzieci zajęte od rana.\n\nThis weekend in Warsaw: Legia vs Pogoń with a family sector, a snowman show and free Christmas workshops in Ursus, Raphael Rogiński plays Coltrane with Natalia Przybysz, a Christmas star at Teatr Guliwer and a free Christmas Carol for kids in Bielany.\n\n#warszawa #warszawaofficial"
+  "caption": "Co u mnie w weekend? Legia pod reflektorami i Mikromusic w Pałacyku ⚽\n\n⚽ Legia Warszawa – Pogoń Szczecin przy Łazienkowskiej 3: pt. 11.12, 20:30, sektor rodzinny 100 zł, ulgowy 85 zł, dziecko do 13 lat 45 zł (wejście C1 od Czerniakowskiej), pozostałe strefy 85–145 zł. Paprykarz niech zostanie w Szczecinie, u mnie grzaniec @legiawarszawa\n\n⛄ Niedziela w Centrum Kultury Ursus, Portiernia, ul. Traktorzystów 20: nd. 13.12, 12:30 „Zimowe przygody Bałwanka Franka” Teatru Jumaja (od 3 lat, 30 zł), 13:30–15:00 warsztaty bożonarodzeniowe dla dzieci, wstęp wolny na wejściówki z Biletyny @centrumkulturyursus\n\n🎤 Mikromusic Acoustic Trio, Natalia Grosiak w kameralnym składzie w Pałacyku Konopackiego Domu Kultury Praga, ul. Strzelecka 11/13: sob. 12.12, 19:00, 40 zł\n\n⭐ „jaśniej! gwiazda, która nie chciała być pierwsza” w Teatrze Guliwer, ul. Różana 16: nd. 13.12, 11:00 i 13:00 (z audiodeskrypcją), na sob. 12.12, 17:00 zostały ostatnie miejsca, od 5 lat, 45–55 zł @teatrguliwer\n\n🕯 „Opowieść wigilijna” Teatru Eden w cyklu Niedzielne Bajeczki, aula Dobrego Miejsca, ul. Dewajtis 3: nd. 13.12, 12:30, bezpłatne wejściówki online od sob. 5.12, 8:00\n\nPiłka w piątek, piosenki w sobotę wieczorem, a dzieci zajęte od rana.\n\nThis weekend in Warsaw: Legia vs Pogoń with a family sector, a snowman show and free Christmas workshops in Ursus, Mikromusic unplugged in Praga, a Christmas star at Teatr Guliwer and a free Christmas Carol for kids in Bielany.\n\n#warszawa #warszawaofficial"
 }
