@@ -2,6 +2,38 @@
 
 Najnowszy na górze. Liczby z Instagram Graph API (`node tools/stats.mjs --write`).
 
+## 2026-11-30 – 2026-12-07
+
+Obserwujący: **6988** (-4 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 5, NON_FOLLOWER 4), postów łącznie 261.
+
+| Konto, ostatnie dni | wartość |
+|---|---|
+| zasięg (konta) | 258 |
+| wyświetlenia | 807 |
+| konta zaangażowane | 16 |
+| interakcje | 19 |
+| wejścia na profil | 27 |
+
+| data | typ | początek opisu | ❤️ | 💬 | zapisy | udost. | zasięg | ER | post |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 | carousel_album | Co u mnie w weekend? Sinatra na Białołęce i Mikoła | 6 | 0 | 1 | 0 | 103 | 0,09% | [link](https://www.instagram.com/p/DgfoY0rHZYB/) |
+| 2026-12-01 | carousel_album | Elfy w Pałacu Staszica i balet pod choinką na Bród | 1 | 0 | 0 | 0 | 54 | 0,01% | [link](https://www.instagram.com/p/Dgaetbdj6u5/) |
+| 2026-11-30 | carousel_album | Grudzień za zero złotych: kino, bazar, trzy wystaw | 5 | 0 | 1 | 2 | 170 | 0,07% | [link](https://www.instagram.com/p/DgXJ538oAnr/) |
+| 2026-11-26 ↺ | carousel_album | Co u mnie w weekend? Falstaff, ikaty i berlińskie  | 2 | 0 | 0 | 0 | 101 | 0,03% | [link](https://www.instagram.com/p/DgNmxhHIX_D/) |
+| 2026-11-24 ↺ | carousel_album | Mikołajki z biletem w kieszeni 🎁 | 2 | 0 | 0 | 0 | 88 | 0,03% | [link](https://www.instagram.com/p/DgIdJLDDD9I/) |
+| 2026-11-23 ↺ | carousel_album | Ikaty z Azji, wilanowski pałac i darmowy wtorek 🧵 | 3 | 1 | 1 | 2 | 151 | 0,06% | [link](https://www.instagram.com/p/DgFIRZjFBT2/) |
+| 2026-11-19 ↺ | carousel_album | Co u mnie w weekend? Jarmark pod Pałacem i Brahms  | 4 | 1 | 0 | 0 | 267 | 0,07% | [link](https://www.instagram.com/p/Df7lOPclw0F/) |
+| 2026-11-17 ↺ | carousel_album | Brat Pinokia i król od czarów 🎭 | 4 | 1 | 0 | 1 | 166 | 0,07% | [link](https://www.instagram.com/p/Df2bl9Hm-uX/) |
+| 2026-11-16 ↺ | image | 86 lat temu zamknięto mur getta 🕯 | 1 | 0 | 0 | 0 | 115 | 0,01% | [link](https://www.instagram.com/p/DfzGsGNHfGS/) |
+
+Publiczność zaangażowana: niedostępna (Instagram pokazuje ją od 100 zaangażowanych osób).
+
+Tabela postów obejmuje 21 dni, liczby narastające: ↺ post sprzed tego tygodnia (zmierzony ponownie), ⏳ post młodszy niż doba (liczby jeszcze rosną).
+
+ER = (polubienia + komentarze) / obserwujący. Wnioski dopisz pod tabelą, oddzielając je od liczb.
+
+**Wnioski (interpretacja, nie liczby):** Drugi tydzień z rzędu najlepiej niosą się listy „za darmo”: karuzela „cały miesiąc” z 30.11 ma najwięcej zasięgu w tygodniu (170), zapis i 2 udostępnienia, podobnie jak „Za darmo” z 23.11 (151, 2 udostępnienia); grudniowe „Za darmo” (7.12, 14.12) zostają w planie, a styczniową listę „cały miesiąc” warto przygotować na początek stycznia. „Weekend u mnie” spadł z 267 (19.11) do ok. 100 (26.11 i 3.12) i nie ma udostępnień; przyczyny nie znam (hipoteza: mniej rozpoznawalne pozycje na okładce i w nagłówku), więc w 10.12 i 17.12 nagłówek zaczyna się od najbardziej znanej pozycji (Legia, Bristol). Wtorkowe „Z dzieckiem” z 1.12 jest najsłabsze (54), ale to jeden pomiar. Rolki z 27.11 i 4.12 nie ma w danych API, więc ich nie oceniam.
+
 ## 2026-11-23 – 2026-11-30
 
 Obserwujący: **6992** (+1 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 2, NON_FOLLOWER 4), postów łącznie 256.
