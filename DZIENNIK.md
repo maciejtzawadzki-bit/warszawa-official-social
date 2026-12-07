@@ -35,3 +35,4 @@
 - 2026-11-30 11:07 · carousel · 2026-11-30-za-darmo · https://www.instagram.com/p/DgXJ538oAnr/
 - 2026-12-01 18:07 · carousel · 2026-12-01-z-dzieckiem · https://www.instagram.com/p/Dgaetbdj6u5/
 - 2026-12-03 18:08 · carousel · 2026-12-03-weekend-u-mnie · https://www.instagram.com/p/DgfoY0rHZYB/
+- 2026-12-07 11:06 · BŁĄD · 2026-12-07-za-darmo · Graph API 17841401471147811/media: {"message":"User not visible","code":210,"type":"OAuthException","error_subcode":2207066,"is_transient":false,"error_user_msg":"Nie można oznaczyć użytkownika pardontotu w tych multimediach.","error_user_title":"Nie można oznaczyć użytkownika w multimediach","fbtrace_id":"AMOdQRd4h_mhgCJbhGGQUOG"}
