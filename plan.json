@@ -1,5 +1,5 @@
 {
-  "zaktualizowano": "2026-12-07T10:07:24.564Z",
+  "zaktualizowano": "2026-12-08T06:48:27.857Z",
   "posty": [
     {
       "id": "2026-10-15-wrocilam",
@@ -361,14 +361,7 @@
       "status": "published",
       "naglowek": "Grudzień za zero złotych: kino, bazar, trzy wystawy 🎁",
       "podpis": "Grudzień za zero złotych: kino, bazar, trzy wystawy 🎁\n\n🎬 Darmowe kino w Domu Sztuki na Ursynowie, ul. Wiolinowa 14: wt. 1.12, 19:00 „Windą na szafot” Louisa Malle’a w cyklu „Andrzej Bukowiecki przedstawia” i śr. 9.12, 19:00 „Smashing Machine” w cyklu „Oscarowe środy”; wstęp wolny @dom.sztuki.ursynow\n\n🏮 Orientalny Bazar Świąteczny w Muzeum Azji i Pacyfiku, ul. Solec 24: sob.–nd. 5–6.12, 10–18, 22 wystawców z prezentami, wstęp wolny @muzeumazji\n\n🧺 Bezpłatne czwartki w Państwowym Muzeum Etnograficznym, ul. Kredytowa 1: w każdy czwartek wszystkie aktualne wystawy bez biletu, także rodzinna „Domy wspólne” @ethnomuseuminwarsaw\n\n📷 „Tobias Zielony. Jak widzieć w ciemności?” w Zachęcie, pl. Małachowskiego 3: wystawa do 14.02.2027, w czwartki 12–20 wstęp wolny @galeria_zacheta\n\n🔊 „Polifonie”, wystawa w nowej siedzibie Sinfonii Varsovii, ul. Grochowska 272: w grudniu w weekendy 4–6, 11–13 i 18–20.12, pt.–nd. 12–21, ostatni dzień 20.12, wstęp wolny @sinfonia_varsovia\n\nPrezentów za was nie kupię, ale adresy na cały miesiąc mam.\n\nFree in Warsaw all December: free film nights in Ursynów, an Asian Christmas bazaar, free Thursdays at the Ethnographic Museum and Zachęta, and the Polifonie exhibition at Sinfonia Varsovia.\n\n#warszawa #warszawaofficial",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-11-30-za-darmo-01-1609cf0e.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-11-30-za-darmo-02-7cf80fb6.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-11-30-za-darmo-03-71593317.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-11-30-za-darmo-04-37082fbb.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-11-30-za-darmo-05-8159bd96.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-11-30-za-darmo-06-3bb3cae0.jpg"
-      ],
+      "obrazy": [],
       "permalink": "https://www.instagram.com/p/DgXJ538oAnr/",
       "uwagi": []
     },
@@ -414,24 +407,6 @@
       "uwagi": []
     },
     {
-      "id": "2026-12-07-za-darmo",
-      "date": "2026-12-07",
-      "time": "11:00",
-      "type": "carousel",
-      "rubric": "Za darmo",
-      "status": "error",
-      "naglowek": "Kasety, mewy i ozdoby z odzysku, a portfel zostaje w domu 🐦",
-      "podpis": "Kasety, mewy i ozdoby z odzysku, a portfel zostaje w domu 🐦\n\n♻️ Eko Sobótki Wawerskiego Centrum Kultury, „Idą Święta – wyślij dobrą wiadomość”: rodzinne warsztaty robienia ozdób z materiałów z odzysku w stylu kamieniczek Starówki i kartek z Królową Śniegu, sob. 12.12, 10:00–14:00, przy choince w Ferio Wawer, ul. Szpotańskiego 4, wstęp wolny @wawerskiecentrumkultury\n\n💿 Świąteczne Targi Małych Wydawców w Pardon, To Tu, al. Armii Ludowej 14: sob. 12.12, od 12:00, płyty, kasety i książki niezależnych wydawnictw, wstęp wolny @pardontotu\n\n🐦 „Śmieszka – warszawska mewa”, spacer ornitologiczny z cyklu Ptasie Spacery Służewskiego Domu Kultury: nd. 13.12, 12:00, zbiórka w parku Dolinka Służewska za SDK, ul. Bacha 15, bez ograniczeń wieku, wstęp wolny @sluzewski_domkultury\n\nNa prezent z winylu trzeba wydać, na mewy już nie.\n\nFree in Warsaw this weekend: recycled Christmas ornament workshops in Wawer, an indie record and cassette fair at Pardon, To Tu, and a winter birdwatching walk in Mokotów.\n\n#warszawa #warszawaofficial",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-07-za-darmo-01-583ec22e.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-07-za-darmo-02-6e8efb6a.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-07-za-darmo-03-f2c3cf95.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-07-za-darmo-04-dd3dc683.jpg"
-      ],
-      "permalink": null,
-      "uwagi": []
-    },
-    {
       "id": "2026-12-08-z-dzieckiem",
       "date": "2026-12-08",
       "time": "18:00",
@@ -449,6 +424,26 @@
       "permalink": null,
       "uwagi": [
         "promocje i otwarcia sklepów to nie nasz temat"
+      ]
+    },
+    {
+      "id": "2026-12-07-za-darmo",
+      "date": "2026-12-09",
+      "time": "11:00",
+      "type": "carousel",
+      "rubric": "Za darmo",
+      "status": "planned",
+      "naglowek": "Kasety, mewy i ozdoby z odzysku, a portfel zostaje w domu 🐦",
+      "podpis": "Kasety, mewy i ozdoby z odzysku, a portfel zostaje w domu 🐦\n\n♻️ Eko Sobótki Wawerskiego Centrum Kultury, „Idą Święta – wyślij dobrą wiadomość”: rodzinne warsztaty robienia ozdób z materiałów z odzysku w stylu kamieniczek Starówki i kartek z Królową Śniegu, sob. 12.12, 10:00–14:00, przy choince w Ferio Wawer, ul. Szpotańskiego 4, wstęp wolny @wawerskiecentrumkultury\n\n💿 Świąteczne Targi Małych Wydawców w Pardon, To Tu, al. Armii Ludowej 14: sob. 12.12, od 12:00, płyty, kasety i książki niezależnych wydawnictw, wstęp wolny @pardontotu\n\n🐦 „Śmieszka – warszawska mewa”, spacer ornitologiczny z cyklu Ptasie Spacery Służewskiego Domu Kultury: nd. 13.12, 12:00, zbiórka w parku Dolinka Służewska za SDK, ul. Bacha 15, bez ograniczeń wieku, wstęp wolny @sluzewski_domkultury\n\nNa prezent z winylu trzeba wydać, na mewy już nie.\n\nFree in Warsaw this weekend: recycled Christmas ornament workshops in Wawer, an indie record and cassette fair at Pardon, To Tu, and a winter birdwatching walk in Mokotów.\n\n#warszawa #warszawaofficial",
+      "obrazy": [
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-07-za-darmo-01-583ec22e.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-07-za-darmo-02-6e8efb6a.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-07-za-darmo-03-f2c3cf95.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-07-za-darmo-04-dd3dc683.jpg"
+      ],
+      "permalink": null,
+      "uwagi": [
+        "slajd 3: grafika bez podpisu autora albo oznaczenia"
       ]
     },
     {
