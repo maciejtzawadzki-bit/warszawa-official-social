@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-22-z-dzieckiem",
+  "date": "2026-12-22",
+  "time": "18:00",
+  "type": "carousel",
+  "status": "planned",
+  "rubric": "Z dzieckiem",
+  "research": "research/2026-12-08.md",
+  "source": [
+    "https://teatrlalka.waw.pl/pl/spektakle/krawiec-niteczka",
+    "https://teatrlalka.waw.pl/pl/bilety",
+    "https://teatrguliwer.pl/spektakl/choinka/",
+    "https://teatrguliwer.pl/bilety/",
+    "https://dkpraga.pl/wydarzenia/wspolne-koledowanie-i-muzykowanie/"
+  ],
+  "tags": ["@teatr_lalka", "@teatrguliwer"],
+  "collab": ["@teatr_lalka", "@teatrguliwer"],
+  "slides": [
+    { "layout": "cover", "image": "media/zrodla/2026-12-22-niteczka-lalka.jpg", "tags": ["@teatr_lalka"], "num": "3", "title": "pomysły\nz dzieckiem\nmiędzy świętami\n27–31.12" },
+    { "layout": "repost", "image": "media/zrodla/2026-12-22-niteczka.jpg", "credit": "@teatr_lalka", "tags": ["@teatr_lalka"], "title": "„Krawiec Niteczka” z muzyką Turnaua", "sub": "27.12 14:00, 29–31.12 12:00 · Teatr Lalka · 60 zł" },
+    { "layout": "repost", "image": "media/zrodla/2026-12-22-choinka.jpg", "credit": "@teatrguliwer · fot. Marta Ankiersztejn", "tags": ["@teatrguliwer"], "title": "„Choinka” Andersena dla 3-latków", "sub": "wt.–śr. 29–30.12, 11:00 i 13:00 · Różana 16 · 50 zł" },
+    { "layout": "repost", "image": "media/zrodla/2026-12-22-koledowanie.jpg", "credit": "Dom Kultury Praga", "tags": [], "title": "kolędy z lirą korbową i djembe", "sub": "śr. 30.12, 18:00 · Pałacyk Konopackiego · 10 zł" }
+  ],
+  "caption": "Krawiec w chmurach i lira korbowa między świętami 🪡\n\n🪡 „Krawiec Niteczka” według Makuszyńskiego, z lalkami Jarosława Kiliana i muzyką Grzegorza Turnaua, Teatr Lalka w Pałacu Kultury i Nauki, pl. Defilad 1: nd. 27.12, 14:00 oraz wt.–czw. 29–31.12, 12:00, od 4 lat, 65 minut, 60 zł @teatr_lalka\n\n🎄 „Choinka” według Andersena, aktorzy, lalki i muzyka na żywo na Scenie Liliput Teatru Guliwer, ul. Różana 16: wt. 29.12 i śr. 30.12, 11:00 i 13:00, od 3 lat, 45 minut, 50 zł, rodzinny 35 zł @teatrguliwer\n\n🎶 Wspólne kolędowanie i muzykowanie z duetem Driady i Dziady, lira korbowa i djembe w Pałacyku Konopackiego Domu Kultury Praga, ul. Strzelecka 11/13: śr. 30.12, 18:00, 10 zł\n\nPierniki się skończą, a teatr zostanie w głowie do ferii.\n\nWith kids in Warsaw between Christmas and New Year: a puppet tailor with Grzegorz Turnau's music at Teatr Lalka, Andersen's Fir Tree for the youngest at Teatr Guliwer and a family carol singalong in Praga.\n\n#warszawa #warszawaofficial"
+}
