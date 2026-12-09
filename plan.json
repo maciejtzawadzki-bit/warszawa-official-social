@@ -1,5 +1,5 @@
 {
-  "zaktualizowano": "2026-12-09T06:57:53.554Z",
+  "zaktualizowano": "2026-12-09T10:07:47.432Z",
   "posty": [
     {
       "id": "2026-10-15-wrocilam",
@@ -424,7 +424,7 @@
       "time": "11:00",
       "type": "carousel",
       "rubric": "Za darmo",
-      "status": "planned",
+      "status": "published",
       "naglowek": "Kasety, mewy i ozdoby z odzysku, a portfel zostaje w domu 🐦",
       "podpis": "Kasety, mewy i ozdoby z odzysku, a portfel zostaje w domu 🐦\n\n♻️ Eko Sobótki Wawerskiego Centrum Kultury, „Idą Święta – wyślij dobrą wiadomość”: rodzinne warsztaty robienia ozdób z materiałów z odzysku w stylu kamieniczek Starówki i kartek z Królową Śniegu, sob. 12.12, 10:00–14:00, przy choince w Ferio Wawer, ul. Szpotańskiego 4, wstęp wolny @wawerskiecentrumkultury\n\n💿 Świąteczne Targi Małych Wydawców w Pardon, To Tu, al. Armii Ludowej 14: sob. 12.12, od 12:00, płyty, kasety i książki niezależnych wydawnictw, wstęp wolny @pardontotu\n\n🐦 „Śmieszka – warszawska mewa”, spacer ornitologiczny z cyklu Ptasie Spacery Służewskiego Domu Kultury: nd. 13.12, 12:00, zbiórka w parku Dolinka Służewska za SDK, ul. Bacha 15, bez ograniczeń wieku, wstęp wolny @sluzewski_domkultury\n\nNa prezent z winylu trzeba wydać, na mewy już nie.\n\nFree in Warsaw this weekend: recycled Christmas ornament workshops in Wawer, an indie record and cassette fair at Pardon, To Tu, and a winter birdwatching walk in Mokotów.\n\n#warszawa #warszawaofficial",
       "obrazy": [
@@ -433,10 +433,8 @@
         "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-07-za-darmo-03-f2c3cf95.jpg",
         "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-07-za-darmo-04-dd3dc683.jpg"
       ],
-      "permalink": null,
-      "uwagi": [
-        "slajd 3: grafika bez podpisu autora albo oznaczenia"
-      ]
+      "permalink": "https://www.instagram.com/p/DguU9KMnd9y/",
+      "uwagi": []
     },
     {
       "id": "2026-12-10-weekend-u-mnie",
