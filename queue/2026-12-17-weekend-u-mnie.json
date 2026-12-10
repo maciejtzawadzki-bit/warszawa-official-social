@@ -5,7 +5,7 @@
   "type": "carousel",
   "status": "planned",
   "rubric": "Weekend u mnie",
-  "research": "research/2026-12-06.md",
+  "research": "research/2026-12-10.md",
   "source": [
     "https://dkpraga.pl/wydarzenia/atom-string-quartet-roman-babik/",
     "https://promkultury.pl/wydarzenie/maly-teatr-kepa-latajacy-teatr-sztuka-ciala-swiateczne-figle-i-psoty-animacje-teatralne-z-postaciami-teatru-sztuka-ciala/",
@@ -13,11 +13,14 @@
     "https://pik.warszawa.pl/polecane/swiateczne-iluminacje-w-warszawie/",
     "https://warszawa19115.pl/-/%C5%9Awi%C4%99ta-w-warszawie-2026",
     "https://www.wck-wawer.pl/marysin/aktualnosci/archiwum-2026/na-calej-polaci-snieg",
-    "https://www.sinfoniavarsovia.org/wydarzenia/polifonie-wystawa/"
+    "https://www.sinfoniavarsovia.org/wydarzenia/polifonie-wystawa/",
+    "https://legiakosz.com/games/118/legia-warszawa-arriva-lotto-twarde-pierniki-torun",
+    "https://bilety.legiakosz.com/"
   ],
   "tags": [
     "@promkultury",
     "@alternatywy.art",
+    "@legiakosz",
     "@miasto_warszawa",
     "@wawerskiecentrumkultury",
     "@sinfonia_varsovia"
@@ -34,7 +37,7 @@
       "tags": [
         "@miasto_warszawa"
       ],
-      "num": "6",
+      "num": "7",
       "title": "pomysłów\nna weekend\nw Warszawie\n18–20.12"
     },
     {
@@ -77,6 +80,16 @@
     },
     {
       "layout": "repost",
+      "ig": "@legiakosz/Dgk4GDqjGkL#3",
+      "credit": "@legiakosz",
+      "tags": [
+        "@legiakosz"
+      ],
+      "title": "Legia kosz z Piernikami z Torunia",
+      "sub": "sob. 15:00 · OSiR Bemowo · od 40 zł"
+    },
+    {
+      "layout": "repost",
       "image": "media/zrodla/2026-12-17-marysin.jpg",
       "credit": "@wawerskiecentrumkultury",
       "tags": [
@@ -96,5 +109,5 @@
       "sub": "pt.–nd. 12:00–21:00 · Grochowska 272 · za darmo"
     }
   ],
-  "caption": "Co u mnie w weekend? Balkon Bristolu śpiewa, a Kapołka gra bluesa 🎸\n\n🎻 Atom String Quartet i Roman Babik: jazzowy fortepian z improwizującym kwartetem smyczkowym w Pałacyku Konopackiego Domu Kultury Praga, ul. Strzelecka 11/13: pt. 18.12, 19:00, 40 zł\n\n🎁 „Świąteczne figle i psoty”, animacje z postaciami Teatru Sztuka Ciała w cyklu Mały Teatr Kępa, Prom Kultury Saska Kępa, ul. Brukselska 23: nd. 20.12, 12:00, 25 zł, dla całej rodziny @promkultury\n\n🎸 „40 lat na scenie”, jubileuszowy koncert Grzegorza Kapołki z gościnnym udziałem Lory Szafran, Ursynowskie Centrum Kultury „Alternatywy”, ul. Indiry Gandhi 9: nd. 20.12, 18:00, bilety w recepcji i online @alternatywy.art\n\n✨ Świąteczne koncerty na Krakowskim Przedmieściu, na scenie przy ul. Tokarzewskiego-Karaszewicza i z balkonu Hotelu Bristol: sob. 19.12 i nd. 20.12, 16:00–19:30, za darmo, z herbatą i piernikami @miasto_warszawa\n\n❄️ „Na całej połaci śnieg”: kolędy, pastorałki i poezja, śpiewa Joanna Trzepiecińska, przy fortepianie Bogdan Hołownia, WCK Filia Marysin, ul. Korkowa 119/123: nd. 20.12, 17:00, 20 zł @wawerskiecentrumkultury\n\n🎨 Ostatni weekend wystawy „Polifonie” Tymka Borowskiego, portret orkiestry w Sinfonii Varsovii, ul. Grochowska 272: pt.–nd. 18–20.12, 12:00–21:00, wstęp wolny @sinfonia_varsovia\n\nPrezenty mogą poczekać do poniedziałku, ja w ten weekend wybieram widownię.\n\nThis weekend in Warsaw: jazz with a string quartet in Praga, a Christmas family show on Saska Kępa, Grzegorz Kapołka's 40th anniversary blues concert, free Christmas concerts on Krakowskie Przedmieście and the last weekend of the free “Polifonie” exhibition.\n\n#warszawa #warszawaofficial"
+  "caption": "Co u mnie w weekend? Balkon Bristolu śpiewa, a Kapołka gra bluesa 🎸\n\n🎻 Atom String Quartet i Roman Babik: jazzowy fortepian z improwizującym kwartetem smyczkowym w Pałacyku Konopackiego Domu Kultury Praga, ul. Strzelecka 11/13: pt. 18.12, 19:00, 40 zł\n\n🎁 „Świąteczne figle i psoty”, animacje z postaciami Teatru Sztuka Ciała w cyklu Mały Teatr Kępa, Prom Kultury Saska Kępa, ul. Brukselska 23: nd. 20.12, 12:00, 25 zł, dla całej rodziny @promkultury\n\n🎸 „40 lat na scenie”, jubileuszowy koncert Grzegorza Kapołki z gościnnym udziałem Lory Szafran, Ursynowskie Centrum Kultury „Alternatywy”, ul. Indiry Gandhi 9: nd. 20.12, 18:00, bilety w recepcji i online @alternatywy.art\n\n✨ Świąteczne koncerty na Krakowskim Przedmieściu, na scenie przy ul. Tokarzewskiego-Karaszewicza i z balkonu Hotelu Bristol: sob. 19.12 i nd. 20.12, 16:00–19:30, za darmo, z herbatą i piernikami @miasto_warszawa\n\n🏀 Legia Warszawa – Arriva Lotto Twarde Pierniki Toruń w PGE Basket Lidze, Hala OSiR Bemowo: sob. 19.12, 15:00, bilety od 40 zł (ulgowy w strefie zielonej), normalne 50–100 zł, dzieci do lat 3 bez miejsca za darmo. Pierniki niech zostaną w Toruniu, na Bemowie zjemy je po meczu @legiakosz\n\n❄️ „Na całej połaci śnieg”: kolędy, pastorałki i poezja, śpiewa Joanna Trzepiecińska, przy fortepianie Bogdan Hołownia, WCK Filia Marysin, ul. Korkowa 119/123: nd. 20.12, 17:00, 20 zł @wawerskiecentrumkultury\n\n🎨 Ostatni weekend wystawy „Polifonie” Tymka Borowskiego, portret orkiestry w Sinfonii Varsovii, ul. Grochowska 272: pt.–nd. 18–20.12, 12:00–21:00, wstęp wolny @sinfonia_varsovia\n\nPrezenty mogą poczekać do poniedziałku, ja w ten weekend wybieram widownię.\n\nThis weekend in Warsaw: jazz with a string quartet in Praga, a Christmas family show on Saska Kępa, Grzegorz Kapołka's 40th anniversary blues concert, free Christmas concerts on Krakowskie Przedmieście, Legia basketball at home and the last weekend of the free “Polifonie” exhibition.\n\n#warszawa #warszawaofficial"
 }
