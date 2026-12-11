@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-11-3-pomysly-na-weekend",
+  "date": "2026-12-11",
+  "type": "reel",
+  "rubric": "Weekend u mnie",
+  "research": "research/2026-12-10.md",
+  "source": [
+    "https://teatrbaj.pl/repertuar/dziadek-do-orzechow/",
+    "https://teatrbaj.pl/bilety/",
+    "https://estrada.com.pl/aktualnosci/warszawski-festiwal-swiateczny-koncerty-na-krakowskim-przedmiesciu-12-13-grudnia-2026/",
+    "https://www.instagram.com/stolecznaestrada/",
+    "https://www.wck-wawer.pl/strefakultury/aktualnosci/archiwum-2026/john-porter"
+  ],
+  "tags": ["@teatrbaj", "@stolecznaestrada", "@wawerskiecentrumkultury"],
+  "slides": [
+    { "layout": "place", "image": "https://teatrbaj.pl/wp-content/uploads/2020/08/Dziadek-do-orzechow_profil.jpg", "title": "3 pomysły\nna weekend", "sub": "12–13.12" },
+    { "layout": "place", "image": "https://teatrbaj.pl/wp-content/uploads/2020/08/Dziadek-do-orzechow_profil.jpg", "title": "Dziadek do orzechów w Baju", "sub": "sob. 17:00, nd. 11:00 · ul. Jagiellońska" },
+    { "layout": "place", "ig": "@miasto_warszawa/Dgit9xBjW26#4", "title": "koncerty na Krakowskim Przedmieściu", "sub": "sob.–nd. 16:00–19:30 · za darmo" },
+    { "layout": "place", "ig": "@wawerskiecentrumkultury/Df9ilRPi9XH", "title": "John Porter na żywo w Wawrze", "sub": "nd. 19:00 · ul. Żegańska 1a" }
+  ],
+  "caption": "Dziadek do orzechów, koncerty pod Bristolem i John Porter 🎄\n\n🐭 „Dziadek do orzechów” w Teatrze Baj, ul. Jagiellońska 28: sob. 17:00 i nd. 11:00, od 7 lat, 49 zł @teatrbaj\n\n🎺 Koncerty pod gołym niebem na Krakowskim Przedmieściu, scena przy ul. Tokarzewskiego-Karaszewicza: sob. i nd. 16:00–19:30, w sobotę m.in. AllDęte i Big Bike Orchestra, w niedzielę m.in. Olga Szomańska i Papuga Fire Show, za darmo @stolecznaestrada\n\n🎸 John Porter na koncercie w WCK, ul. Żegańska 1a w Wawrze: nd. 19:00, bilety w kasie WCK i online @wawerskiecentrumkultury\n\nThis weekend in Warsaw: The Nutcracker with puppets at Teatr Baj, free Christmas concerts on Krakowskie Przedmieście and John Porter live in Wawer.\n\n#warszawa #warszawaofficial"
+}
