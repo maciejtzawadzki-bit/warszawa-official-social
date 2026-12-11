@@ -5,19 +5,62 @@
   "type": "carousel",
   "status": "planned",
   "rubric": "Z dzieckiem",
-  "research": "research/2026-12-04.md",
+  "research": "research/2026-12-11.md",
   "source": [
-    "https://zoliborskidomkultury.pl/prochownia/wydarzenia/ziemskie-rzeczy-podlazniczka-z-lasu/2026-12-18/",
+    "https://www.wck-wawer.pl/wck-murowanka/aktualnosci/archiwum-2026/swiateczne-warsztaty-z-mubabao",
     "https://muzhp.pl/kino-film/historanki-z-zimowym-misiem-uszatkiem",
     "https://sdk.waw.pl/wydarzenia/rodzaj-wydarzenia/kino/pikkuli-i-swiateczny-renifer-dobre-kino-po-sasiedzku"
   ],
-  "tags": ["@zoliborski.dom.kultury", "@muzeumhistoriipolski", "@sluzewski_domkultury"],
-  "collab": ["@sluzewski_domkultury", "@zoliborski.dom.kultury", "@muzeumhistoriipolski"],
-  "slides": [
-    { "layout": "cover", "image": "media/zrodla/2026-12-15-uszatek.jpg", "tags": ["@muzeumhistoriipolski"], "num": "3", "title": "pomysły\nz dzieckiem\nprzed Wigilią\n18–20.12" },
-    { "layout": "repost", "image": "media/zrodla/2026-12-15-podlazniczka.jpg", "credit": "@zoliborski.dom.kultury", "tags": ["@zoliborski.dom.kultury"], "title": "podłaźniczka z gałązek i szyszek", "sub": "pt. 18.12, 18:00 · Prochownia Południowa · 40 zł" },
-    { "layout": "repost", "image": "media/zrodla/2026-12-15-uszatek.jpg", "credit": "@muzeumhistoriipolski", "tags": ["@muzeumhistoriipolski"], "title": "zimowy Miś Uszatek i warsztaty", "sub": "nd. 20.12, 11:00 · Cytadela · 20–25 zł" },
-    { "layout": "repost", "image": "media/zrodla/2026-12-15-pikkuli.jpg", "credit": "@sluzewski_domkultury", "tags": ["@sluzewski_domkultury"], "title": "świąteczny renifer w kinie na Służewie", "sub": "nd. 20.12, 17:00 · Bacha 15 · 11 zł" }
+  "tags": [
+    "@wawerskiecentrumkultury",
+    "@muzeumhistoriipolski",
+    "@sluzewski_domkultury"
   ],
-  "caption": "Podłaźniczka, Miś Uszatek i renifer: ostatni weekend przed Wigilią 🦌\n\n🌲 „Ziemskie rzeczy: Podłaźniczka z lasu”, warsztaty robienia dawnej ozdoby z gałązek i szyszek w Prochowni Południowej Żoliborskiego Domu Kultury, ul. Czarnieckiego 51: pt. 18.12, 18:00–20:00, dla każdego, 40 zł, zapisy od śr. 9.12, 12:00 @zoliborski.dom.kultury\n\n🧸 „Historanki z zimowym Misiem Uszatkiem”: 50 minut zimowych bajek i 40 minut warsztatów w Muzeum Historii Polski na Cytadeli, ul. Gwardii 1: nd. 20.12, 11:00, 25 zł, ulgowy 20 zł, dzieci do 3 lat bez biletu @muzeumhistoriipolski\n\n🦌 „Pikkuli i Świąteczny Renifer” w cyklu „Dobre kino po sąsiedzku” w Służewskim Domu Kultury, ul. Bacha 15: nd. 20.12, 17:00, od 4 lat, 11 zł @sluzewski_domkultury\n\nNa podłaźniczkę zapisy ruszają w środę w południe, potem już tylko gałązki z choinki.\n\nWith kids in Warsaw before Christmas: an old-Polish straw-and-branch decoration workshop in Żoliborz, winter cartoons and crafts at the Museum of Polish History and a Christmas reindeer film in Mokotów.\n\n#warszawa #warszawaofficial"
+  "collab": [
+    "@sluzewski_domkultury",
+    "@wawerskiecentrumkultury",
+    "@muzeumhistoriipolski"
+  ],
+  "slides": [
+    {
+      "layout": "cover",
+      "image": "media/zrodla/2026-12-15-uszatek.jpg",
+      "tags": [
+        "@muzeumhistoriipolski"
+      ],
+      "num": "3",
+      "title": "pomysły\nz dzieckiem\nprzed Wigilią\n19–20.12"
+    },
+    {
+      "layout": "repost",
+      "image": "media/zrodla/2026-12-15-mubabao.jpg",
+      "credit": "@wawerskiecentrumkultury",
+      "tags": [
+        "@wawerskiecentrumkultury"
+      ],
+      "title": "rodzinna szopka z klocków MuBaBaO",
+      "sub": "sob. 19.12, 11:00 · WCK Murowanka, Płowiecka 77 · 10 zł"
+    },
+    {
+      "layout": "repost",
+      "image": "media/zrodla/2026-12-15-uszatek.jpg",
+      "credit": "@muzeumhistoriipolski",
+      "tags": [
+        "@muzeumhistoriipolski"
+      ],
+      "title": "zimowy Miś Uszatek i warsztaty",
+      "sub": "nd. 20.12, 11:00 · Cytadela · 20–25 zł"
+    },
+    {
+      "layout": "repost",
+      "image": "media/zrodla/2026-12-15-pikkuli.jpg",
+      "credit": "@sluzewski_domkultury",
+      "tags": [
+        "@sluzewski_domkultury"
+      ],
+      "title": "świąteczny renifer w kinie na Służewie",
+      "sub": "nd. 20.12, 17:00 · Bacha 15 · 11 zł"
+    }
+  ],
+  "caption": "Szopka z klocków, Miś Uszatek i renifer na weekend przed Wigilią 🦌\n\n🧩 Świąteczne warsztaty rodzinne z MuBaBaO, Muzeum Bajek, Baśni i Opowieści: wigilijne opowieści, szopki z drewnianych klocków i „bombkostwory” w WCK Filia Murowanka, ul. Płowiecka 77: sob. 19.12, 11:00, dzieci od 6 lat z dorosłymi, 10 zł @wawerskiecentrumkultury\n\n🧸 „Historanki z zimowym Misiem Uszatkiem”: 50 minut zimowych bajek i 40 minut warsztatów w Muzeum Historii Polski na Cytadeli, ul. Gwardii 1: nd. 20.12, 11:00, 25 zł, ulgowy 20 zł, dzieci do 3 lat bez biletu @muzeumhistoriipolski\n\n🦌 „Pikkuli i Świąteczny Renifer” w cyklu „Dobre kino po sąsiedzku” w Służewskim Domu Kultury, ul. Bacha 15: nd. 20.12, 17:00, od 4 lat, 11 zł @sluzewski_domkultury\n\nKlocki zostają w Wawrze, a pomysł na domową szopkę wraca z wami.\n\nWith kids in Warsaw before Christmas: a family nativity-scene workshop with wooden blocks in Wawer, winter cartoons and crafts at the Museum of Polish History and a Christmas reindeer film in Mokotów.\n\n#warszawa #warszawaofficial"
 }
