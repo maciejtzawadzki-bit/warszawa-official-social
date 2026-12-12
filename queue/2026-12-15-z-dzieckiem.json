@@ -5,51 +5,52 @@
   "type": "carousel",
   "status": "planned",
   "rubric": "Z dzieckiem",
-  "research": "research/2026-12-11.md",
+  "research": "research/2026-12-12.md",
   "source": [
-    "https://www.wck-wawer.pl/wck-murowanka/aktualnosci/archiwum-2026/swiateczne-warsztaty-z-mubabao",
-    "https://muzhp.pl/kino-film/historanki-z-zimowym-misiem-uszatkiem",
-    "https://sdk.waw.pl/wydarzenia/rodzaj-wydarzenia/kino/pikkuli-i-swiateczny-renifer-dobre-kino-po-sasiedzku"
+    "https://www.dorozkarnia.pl/events_list/koncert-wigilijne-opowiesci-duska/",
+    "https://oko.com.pl/wydarzenia/zaginiona-gwiazdka",
+    "https://sdk.waw.pl/wydarzenia/rodzaj-wydarzenia/kino/pikkuli-i-swiateczny-renifer-dobre-kino-po-sasiedzku",
+    "https://warszawa19115.pl/-/zima-w-mie%C5%9Bcie-2027"
   ],
   "tags": [
-    "@wawerskiecentrumkultury",
-    "@muzeumhistoriipolski",
+    "@dorozkarnia",
+    "@osrodekkulturyochoty",
     "@sluzewski_domkultury"
   ],
   "collab": [
-    "@sluzewski_domkultury",
-    "@wawerskiecentrumkultury",
-    "@muzeumhistoriipolski"
+    "@dorozkarnia",
+    "@osrodekkulturyochoty",
+    "@sluzewski_domkultury"
   ],
   "slides": [
     {
       "layout": "cover",
-      "image": "media/zrodla/2026-12-15-uszatek.jpg",
+      "image": "media/zrodla/2026-12-15-gwiazdka.jpg",
       "tags": [
-        "@muzeumhistoriipolski"
+        "@osrodekkulturyochoty"
       ],
       "num": "3",
       "title": "pomysły\nz dzieckiem\nprzed Wigilią\n19–20.12"
     },
     {
       "layout": "repost",
-      "image": "media/zrodla/2026-12-15-mubabao.jpg",
-      "credit": "@wawerskiecentrumkultury",
+      "image": "media/zrodla/2026-12-15-dusek.jpg",
+      "credit": "@dorozkarnia",
       "tags": [
-        "@wawerskiecentrumkultury"
+        "@dorozkarnia"
       ],
-      "title": "rodzinna szopka z klocków MuBaBaO",
-      "sub": "sob. 19.12, 11:00 · WCK Murowanka, Płowiecka 77 · 10 zł"
+      "title": "wigilijne opowieści z kolędami",
+      "sub": "sob. 19.12, 12:30 · Siekierkowska 28 · wejściówka 0 zł"
     },
     {
       "layout": "repost",
-      "image": "media/zrodla/2026-12-15-uszatek.jpg",
-      "credit": "@muzeumhistoriipolski",
+      "image": "media/zrodla/2026-12-15-gwiazdka.jpg",
+      "credit": "@osrodekkulturyochoty",
       "tags": [
-        "@muzeumhistoriipolski"
+        "@osrodekkulturyochoty"
       ],
-      "title": "zimowy Miś Uszatek i warsztaty",
-      "sub": "nd. 20.12, 11:00 · Cytadela · 20–25 zł"
+      "title": "spektakl o zaginionej gwiazdce",
+      "sub": "nd. 20.12, 17:00 · OKO, Radomska 13/21 · wstęp wolny"
     },
     {
       "layout": "repost",
@@ -62,5 +63,5 @@
       "sub": "nd. 20.12, 17:00 · Bacha 15 · 11 zł"
     }
   ],
-  "caption": "Szopka z klocków, Miś Uszatek i renifer na weekend przed Wigilią 🦌\n\n🧩 Świąteczne warsztaty rodzinne z MuBaBaO, Muzeum Bajek, Baśni i Opowieści: wigilijne opowieści, szopki z drewnianych klocków i „bombkostwory” w WCK Filia Murowanka, ul. Płowiecka 77: sob. 19.12, 11:00, dzieci od 6 lat z dorosłymi, 10 zł @wawerskiecentrumkultury\n\n🧸 „Historanki z zimowym Misiem Uszatkiem”: 50 minut zimowych bajek i 40 minut warsztatów w Muzeum Historii Polski na Cytadeli, ul. Gwardii 1: nd. 20.12, 11:00, 25 zł, ulgowy 20 zł, dzieci do 3 lat bez biletu @muzeumhistoriipolski\n\n🦌 „Pikkuli i Świąteczny Renifer” w cyklu „Dobre kino po sąsiedzku” w Służewskim Domu Kultury, ul. Bacha 15: nd. 20.12, 17:00, od 4 lat, 11 zł @sluzewski_domkultury\n\nKlocki zostają w Wawrze, a pomysł na domową szopkę wraca z wami.\n\nWith kids in Warsaw before Christmas: a family nativity-scene workshop with wooden blocks in Wawer, winter cartoons and crafts at the Museum of Polish History and a Christmas reindeer film in Mokotów.\n\n#warszawa #warszawaofficial"
+  "caption": "Gwiazdka na Ochocie, opowieści w Dorożkarni i renifer na Służewie 🌟\n\n🎄 „Wigilijne opowieści Duska”, koncert z opowieścią, ludowymi pieśniami i kolędami zespołu Niebieska Poduszka w Domu Kultury Dorożkarnia, ul. Siekierkowska 28: sob. 19.12, 12:30–13:30, dzieci od 4 lat z opiekunami, bezpłatne wejściówki online @dorozkarnia\n\n🌟 „Zaginiona gwiazdka”, familijny spektakl Teatru Damier w Ośrodku Kultury Ochoty, ul. Radomska 13/21: nd. 20.12, 17:00, wstęp wolny po zapisie na stronie OKO @osrodekkulturyochoty\n\n🦌 „Pikkuli i Świąteczny Renifer” w cyklu „Dobre kino po sąsiedzku” w Służewskim Domu Kultury, ul. Bacha 15: nd. 20.12, 17:00, od 4 lat, 11 zł @sluzewski_domkultury\n\nA ferie zaczynają się już w grudniu: zapisy do Zimy w Mieście trwają do 3.01.\n\nWith kids in Warsaw before Christmas: a free Christmas storytelling concert in Mokotów, a free family show about a lost star in Ochota and a Christmas reindeer film at Służew.\n\n#warszawa #warszawaofficial"
 }
