@@ -32,6 +32,8 @@ Tabela postów obejmuje 21 dni, liczby narastające: ↺ post sprzed tego tygodn
 
 ER = (polubienia + komentarze) / obserwujący. Wnioski dopisz pod tabelą, oddzielając je od liczb.
 
+**Wnioski (interpretacja, nie liczby):** Zasięg konta wzrósł z 258 do 517 kont przy podobnej liczbie postów; najwięcej zasięgu w tym tygodniu ma wtorkowe „Z dzieckiem” z 8.12 (208), a „Weekend u mnie” z 10.12 odbił do 139 i ma pierwsze od 19.11 udostępnienie (hipoteza: znana pozycja w nagłówku, Legia, ale to jeden pomiar). Karuzela „cały miesiąc” z 30.11 po dwóch tygodniach ma 244 zasięgu, 2 zapisy i 2 udostępnienia, więc listy na kilka tygodni nadal niosą się najdłużej; styczniową trzeba wydać najpóźniej 2.01, żeby zmieściła się przed końcem zapisów do Zimy w Mieście (3.01). **Próba rolek (do 14.12) nie dała danych:** na profilu jest tylko rolka z 13.11 (2 polubienia); rolki z 20.11, 27.11, 4.12 i 11.12 przygotowano, ale nie zostały opublikowane, więc formatu nie da się ocenić.
+
 ## 2026-11-30 – 2026-12-07
 
 Obserwujący: **6988** (-4 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 5, NON_FOLLOWER 4), postów łącznie 261.
