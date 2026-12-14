@@ -2,6 +2,36 @@
 
 Najnowszy na górze. Liczby z Instagram Graph API (`node tools/stats.mjs --write`).
 
+## 2026-12-07 – 2026-12-14
+
+Obserwujący: **6989** (+1 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 5, NON_FOLLOWER 3), postów łącznie 267.
+
+| Konto, ostatnie dni | wartość |
+|---|---|
+| zasięg (konta) | 517 |
+| wyświetlenia | 1226 |
+| konta zaangażowane | 9 |
+| interakcje | 13 |
+| wejścia na profil | 25 |
+
+| data | typ | początek opisu | ❤️ | 💬 | zapisy | udost. | zasięg | ER | post |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-10 | carousel_album | Co u mnie w weekend? Legia pod reflektorami i Mikr | 3 | 0 | 0 | 1 | 139 | 0,04% | [link](https://www.instagram.com/p/Dgxrm1Mn8vi/) |
+| 2026-12-09 | carousel_album | Kasety, mewy i ozdoby z odzysku, a portfel zostaje | 2 | 0 | 0 | 1 | 164 | 0,03% | [link](https://www.instagram.com/p/DguU9KMnd9y/) |
+| 2026-12-08 | carousel_album | Bałwanek na Grochowie i wełniane nuty na Starówce  | 4 | 0 | 0 | 0 | 208 | 0,06% | [link](https://www.instagram.com/p/DgsgN-nGMX-/) |
+| 2026-12-03 ↺ | carousel_album | Co u mnie w weekend? Sinatra na Białołęce i Mikoła | 6 | 0 | 2 | 0 | 123 | 0,09% | [link](https://www.instagram.com/p/DgfoY0rHZYB/) |
+| 2026-12-01 ↺ | carousel_album | Elfy w Pałacu Staszica i balet pod choinką na Bród | 1 | 0 | 0 | 0 | 70 | 0,01% | [link](https://www.instagram.com/p/Dgaetbdj6u5/) |
+| 2026-11-30 ↺ | carousel_album | Grudzień za zero złotych: kino, bazar, trzy wystaw | 6 | 0 | 2 | 2 | 244 | 0,09% | [link](https://www.instagram.com/p/DgXJ538oAnr/) |
+| 2026-11-26 ↺ | carousel_album | Co u mnie w weekend? Falstaff, ikaty i berlińskie  | 2 | 0 | 0 | 0 | 111 | 0,03% | [link](https://www.instagram.com/p/DgNmxhHIX_D/) |
+| 2026-11-24 ↺ | carousel_album | Mikołajki z biletem w kieszeni 🎁 | 2 | 0 | 0 | 0 | 90 | 0,03% | [link](https://www.instagram.com/p/DgIdJLDDD9I/) |
+| 2026-11-23 ↺ | carousel_album | Ikaty z Azji, wilanowski pałac i darmowy wtorek 🧵 | 3 | 1 | 1 | 2 | 151 | 0,06% | [link](https://www.instagram.com/p/DgFIRZjFBT2/) |
+
+Publiczność zaangażowana: niedostępna (Instagram pokazuje ją od 100 zaangażowanych osób).
+
+Tabela postów obejmuje 21 dni, liczby narastające: ↺ post sprzed tego tygodnia (zmierzony ponownie), ⏳ post młodszy niż doba (liczby jeszcze rosną).
+
+ER = (polubienia + komentarze) / obserwujący. Wnioski dopisz pod tabelą, oddzielając je od liczb.
+
 ## 2026-11-30 – 2026-12-07
 
 Obserwujący: **6988** (-4 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 5, NON_FOLLOWER 4), postów łącznie 261.
