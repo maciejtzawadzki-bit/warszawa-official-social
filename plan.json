@@ -1,5 +1,5 @@
 {
-  "zaktualizowano": "2026-12-14T10:07:45.563Z",
+  "zaktualizowano": "2026-12-15T07:03:41.634Z",
   "posty": [
     {
       "id": "2026-10-15-wrocilam",
@@ -545,6 +545,29 @@
       "uwagi": [
         "pozycja bez @organizatora: Wspólne kolędowanie i muzykowanie z due…",
         "slajd 4: grafika bez podpisu autora albo oznaczenia"
+      ]
+    },
+    {
+      "id": "2026-12-23-swieta-u-mnie",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "type": "carousel",
+      "rubric": "Moje święta",
+      "status": "planned",
+      "naglowek": "Karlsson, Bach i zabytkowe tramwaje: moje święta po kolacji 🎄",
+      "podpis": "Karlsson, Bach i zabytkowe tramwaje: moje święta po kolacji 🎄\n\n🖼️ Muzeum Plakatu w Wilanowie po pięcioletnim remoncie, z polską szkołą plakatu: sob. 26.12, 12:00–17:00, 22 zł, bilet rodzinny 38 zł, dzieci do 7 lat bez biletu; 24 i 25.12 zamknięte @postermuseuminwilanow\n\n🐱 Świąteczne poranki w Kinie Muranów, ul. Gen. Andersa 5: sob. 26.12, 11:00 „Kicia Kocia pod choinkę”, nd. 27.12, 11:00 „Trefliki ratują Święta”, od 3 lat, 20 zł, ulgowy 18 zł, dzieci do 3 lat bez biletu @kinomuranow\n\n🚋 Zabytkowe tramwaje linii M: sob. 26.12, 12:00–17:00, start przy Dworcu Wschodnim od ul. Kijowskiej, jazda na zwykłym bilecie komunikacji miejskiej @tramwaje_warszawskie\n\n🚀 „Karlsson z Dachu” według Astrid Lindgren, świeża premiera Teatru Baj, ul. Jagiellońska 28: nd. 27.12, 15:30 i 17:30, od 5 lat, 49 zł @teatrbaj\n\n🎼 Jan Sebastian Bach, „Oratorium na Boże Narodzenie”, kantaty I–III, w ramach Śródmiejskiego Kolędowania: Zespół Muzyki Dawnej „La Tempesta” i Chór Kameralny „In Laetitia”, kościół Nawiedzenia NMP na Nowym Mieście, ul. Przyrynek 2: nd. 27.12, 19:30, wstęp wolny\n\nPo wigilijnym stole trzeba się przejść, a ja trasę mam już rozpisaną.\n\nChristmas in Warsaw: the renovated Poster Museum in Wilanów, Christmas cartoons for kids at Kino Muranów, historic trams on line M, Karlsson-on-the-Roof at Teatr Baj and Bach's Christmas Oratorio with free entry in the New Town.\n\n#warszawa #warszawaofficial",
+      "obrazy": [
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-23-swieta-u-mnie-01-729c759f.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-23-swieta-u-mnie-02-c13883bb.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-23-swieta-u-mnie-03-f8c3b253.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-23-swieta-u-mnie-04-8f74f6bf.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-23-swieta-u-mnie-05-95e76abf.jpg",
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-23-swieta-u-mnie-06-baa53a6d.jpg"
+      ],
+      "permalink": null,
+      "uwagi": [
+        "pozycja bez @organizatora: Jan Sebastian Bach, „Oratorium na Boże …",
+        "slajd 6: grafika bez podpisu autora albo oznaczenia"
       ]
     }
   ]
