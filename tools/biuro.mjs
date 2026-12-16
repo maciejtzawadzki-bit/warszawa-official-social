@@ -34,9 +34,20 @@ const flaga = (nazwa) => {
 const pytanie = flaga("--pytanie");
 const krok = flaga("--krok");
 const wazneDoTekst = flaga("--wazne-do");
+// z:4252: materiał do obejrzenia w karcie Macieja (gotowy tekst, lista, liczby): --material "tekst" albo --material-plik ścieżka.
+const materialPlik = flaga("--material-plik");
+let material = flaga("--material");
+if (materialPlik) {
+  try {
+    material = (await import("node:fs")).readFileSync(materialPlik, "utf8").trim() || material;
+  } catch (e) {
+    console.log(`Biuro KMZ: UWAGA: nie odczytano --material-plik (${String(e?.message ?? e).slice(0, 80)}); wynik idzie bez materiału.`);
+  }
+}
 const [co, status, podsumowanie, link] = argumenty;
+if (status === "czeka" && !material) console.log("Biuro KMZ: UWAGA: wynik „czeka” bez --material: karta Macieja pokaże samo podsumowanie. Wklej to, co ma obejrzeć (treść postów, wydarzenia, liczby).");
 if (!ZADANIA[co] || !["ok", "blad", "czeka"].includes(status) || !podsumowanie) {
-  console.log('Biuro KMZ: użycie: node tools/biuro.mjs <publikacja|research|plan|rolki> <ok|blad|czeka> "zdanie" [link] [--pytanie "…"] [--krok "…"] [--wazne-do "RRRR-MM-DD HH:MM"]; wyniku nie zapisano.');
+  console.log('Biuro KMZ: użycie: node tools/biuro.mjs <publikacja|research|plan|rolki> <ok|blad|czeka> "zdanie" [link] [--pytanie "…"] [--krok "…"] [--material "…" | --material-plik plik] [--wazne-do "RRRR-MM-DD HH:MM"]; wyniku nie zapisano.');
   process.exit(0);
 }
 let wazneDo = wazneDoTekst ? naChwile(wazneDoTekst) : null;
@@ -66,6 +77,7 @@ try {
       zadanie: ZADANIA[co], status, podsumowanie: podsumowanie.slice(0, 2000), link: link?.startsWith("https://") ? link : null,
       ...(pytanie ? { pytanie: pytanie.slice(0, 500) } : {}),
       ...(krok ? { krok: krok.slice(0, 300) } : {}),
+      ...(material ? { tresc: material.slice(0, 20000) } : {}),
       ...(wazneDo ? { wazne_do: wazneDo } : {}),
     }),
     signal: AbortSignal.timeout(20_000),
