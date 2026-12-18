@@ -50,7 +50,12 @@ const [co, statusArg, podsumowanieArg, link] = argumenty;
 const cicho = statusArg === "cicho" && co === "publikacja";
 const status = cicho ? "ok" : statusArg;
 const podsumowanie = cicho && podsumowanieArg ? `Cicho: ${podsumowanieArg}` : podsumowanieArg;
-if (status === "czeka" && !material) console.log("Biuro KMZ: UWAGA: wynik „czeka” bez --material: karta Macieja pokaże samo podsumowanie. Wklej to, co ma obejrzeć (treść postów, wydarzenia, liczby).");
+// z:4262: wynik „czeka” bez materiału nie idzie do panelu (karta Macieja pokazałaby samo podsumowanie, czyli opis drogi). Skrypt
+// kończy bez zapisu i mówi, co dopisać; agent powtarza to samo polecenie z --material albo --material-plik.
+if (status === "czeka" && !material) {
+  console.log("Biuro KMZ: wyniku „czeka” NIE zapisano: brak --material. Dopisz to, co Maciej ma obejrzeć w karcie (treść postów, wydarzenia, liczby; --material \"tekst\" albo --material-plik plik) i uruchom to samo polecenie jeszcze raz.");
+  process.exit(0);
+}
 if (!ZADANIA[co] || !["ok", "blad", "czeka"].includes(status) || !podsumowanie) {
   console.log('Biuro KMZ: użycie: node tools/biuro.mjs <publikacja|research|plan|rolki> <ok|blad|czeka|cicho> "zdanie" [link] [--pytanie "…"] [--krok "…"] [--material "…" | --material-plik plik] [--wazne-do "RRRR-MM-DD HH:MM"]; wyniku nie zapisano.');
   process.exit(0);
