@@ -20,7 +20,12 @@ const RAW = "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-offi
 const OD = new Date(Date.now() - 7 * 86_400_000).toISOString().slice(0, 10);
 
 async function obrazy(p) {
-  if (p.video || !(p.date >= OD)) return [];
+  if (!(p.date >= OD)) return [];
+  // Rolka (wideo): w panelu jej okładka, media/video/<id>.jpg (tools/reel.mjs --do-kolejki).
+  if (p.video) {
+    const okladka = path.join(MEDIA, "video", p.video.replace(/\.mp4$/, ".jpg"));
+    return existsSync(okladka) ? [`${RAW}/video/${path.basename(okladka)}`] : [];
+  }
   const pngi = (p.slides ?? [])
     .map((_, i) => path.join(MEDIA, `${p.id}-${String(i + 1).padStart(2, "0")}.png`))
     .filter((f) => existsSync(f));
