@@ -44,10 +44,15 @@ if (materialPlik) {
     console.log(`Biuro KMZ: UWAGA: nie odczytano --material-plik (${String(e?.message ?? e).slice(0, 80)}); wynik idzie bez materiału.`);
   }
 }
-const [co, status, podsumowanie, link] = argumenty;
+const [co, statusArg, podsumowanieArg, link] = argumenty;
+// „cicho” (tylko publikacja, 18.12.2026): przebieg bez posta na tę godzinę. W bazie to zwykły wiersz `ok`, żeby lampka S3
+// widziała, że przebieg się odbył; podsumowanie zaczyna się od „Cicho: ”, a automat nie wysyła z tego żadnej wiadomości.
+const cicho = statusArg === "cicho" && co === "publikacja";
+const status = cicho ? "ok" : statusArg;
+const podsumowanie = cicho && podsumowanieArg ? `Cicho: ${podsumowanieArg}` : podsumowanieArg;
 if (status === "czeka" && !material) console.log("Biuro KMZ: UWAGA: wynik „czeka” bez --material: karta Macieja pokaże samo podsumowanie. Wklej to, co ma obejrzeć (treść postów, wydarzenia, liczby).");
 if (!ZADANIA[co] || !["ok", "blad", "czeka"].includes(status) || !podsumowanie) {
-  console.log('Biuro KMZ: użycie: node tools/biuro.mjs <publikacja|research|plan|rolki> <ok|blad|czeka> "zdanie" [link] [--pytanie "…"] [--krok "…"] [--material "…" | --material-plik plik] [--wazne-do "RRRR-MM-DD HH:MM"]; wyniku nie zapisano.');
+  console.log('Biuro KMZ: użycie: node tools/biuro.mjs <publikacja|research|plan|rolki> <ok|blad|czeka|cicho> "zdanie" [link] [--pytanie "…"] [--krok "…"] [--material "…" | --material-plik plik] [--wazne-do "RRRR-MM-DD HH:MM"]; wyniku nie zapisano.');
   process.exit(0);
 }
 let wazneDo = wazneDoTekst ? naChwile(wazneDoTekst) : null;
