@@ -31,7 +31,7 @@ Ustalenia właściciela z 14.10.2026. Zasady pracy automatu są w `CLAUDE.md`. T
 
 ## Rytm i narzędzie
 
-- 5 postów tygodniowo (rubryki w `CLAUDE.md`), 1–2 rolki tygodniowo w półautomacie (właściciel dodaje modną muzykę w aplikacji, bo API jej nie dodaje).
+- 5 postów tygodniowo (rubryki w `CLAUDE.md`) i rolka w każdą sobotę. Do 18.12.2026 rolki były półautomatem (właściciel miał dodać muzykę w aplikacji) i z pięciu przygotowanych wyszła jedna; od 18.12 wychodzą automatem bez muzyki z biblioteki (test do 31.01.2027, `CLAUDE.md`).
 - Automat: codziennie rano research i plan kroczący na około 5 publikacji do przodu (agent wybiera, podmienia i przesuwa posty, gdy znajdzie coś lepszego, najpóźniej 12 godzin przed publikacją; decyzja właściciela 23.10.2026), prawo weta właściciela w panelu KMZ (brak odpowiedzi oznacza publikację), publikacja codziennie przez API o 11:00 i 18:00.
 - Więcej postów dopiero wtedy, gdy jakość i statystyki się utrzymają. Jedna pomyłka w dacie albo w „za darmo” kosztuje zaufanie.
 
@@ -70,3 +70,5 @@ Obserwujących przynosi wartość informacji, zdjęcie jest tłem (właściciel 
 | Sprzeciw autora grafiki | oznaczenie autora; usunięcie posta tego samego dnia |
 | Żart w dniu uroczystym | kalendarz dni uroczystych (`docs/KALENDARZ_ZRODLA.md`) |
 | Przekomarzanie przechodzi w obrażanie | zasady głosu; weto właściciela |
+
+**Decyzja Macieja z 18.12.2026** (z:4199 biura KMZ, po audycie konta z 15.12: obserwujących +2 w dwa miesiące, rolki i współautorstwa praktycznie nie działają): „Przyjmuję i zlecam: Zmienić zasady automatu: rolki bez muzyki publikowane automatem i pytanie w czwartkowej karuzeli, test 4–6 tygodni”. Test do 31.01.2027: rolka co sobotę o 11:00 automatem, bez muzyki z biblioteki; czwartkowa karuzela „Weekend u mnie” z jednym pytaniem do obserwujących. Ocena 18.01 i 1.02.2027 w raporcie tygodnia. Cele z audytu (hipotezy, nie obietnice): zasięg konta w tygodniu z ok. 500 do 1000+, komentarze pod czwartkową karuzelą z 0 do 2+.

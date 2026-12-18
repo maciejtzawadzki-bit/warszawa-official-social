@@ -122,6 +122,16 @@ export function uwagiPosta(post, wszystkie = []) {
     if (lista.length && lista.length - powtorki.length < 3) uwagi.push(`rolka: ${powtorki.length} z ${lista.length} wydarzeń już w postach z tego tygodnia, nowych ma być co najmniej 3`);
   }
 
+  // Rolka w kolejce publikacji (od 18.12.2026 wychodzi automatem) musi mieć plik wideo.
+  if (post.type === "reel" && post.status === "planned" && !post.video) uwagi.push("rolka w kolejce bez pliku wideo (pole video, tools/reel.mjs --do-kolejki)");
+
+  // Test do 31.01.2027 (Maciej 18.12.2026, z:4199): czwartkowa karuzela „Weekend u mnie” zadaje w opisie jedno pytanie
+  // do obserwujących (poza nagłówkiem „Co u mnie w weekend?”), żeby zbierać komentarze.
+  if (post.type === "carousel" && SERIA.test(naglowek) && String(post.date ?? "") >= "2026-12-18" && String(post.date ?? "") <= "2027-01-31") {
+    const polski = akapity.slice(0, en < 0 ? undefined : en).join("\n").split("\n").slice(1).join("\n");
+    if (!polski.includes("?")) uwagi.push("czwartkowa karuzela bez pytania do obserwujących (test do 31.01: jedno pytanie przed częścią po angielsku)");
+  }
+
   const dzien = String(post.date ?? "").slice(5);
   if (UROCZYSTE[dzien]) {
     if (ZARTOBLIWE.test(opis)) uwagi.push(`dzień uroczysty ${UROCZYSTE[dzien]}: korona albo żartobliwe emotki`);
@@ -138,9 +148,9 @@ export function uwagiPosta(post, wszystkie = []) {
     if (s.layout === "repost" && !String(s.title ?? "").trim()) uwagi.push(`slajd ${i + 1}: grafika bez czarnego podpisu (title: co to jest, sub: kiedy, gdzie, za ile)`);
   });
 
-  if (feed && !start) {
+  if (feed && !start && post.type !== "reel") {
     // Post zastępczy (pole `zastepuje`) i ten, który zastępuje, nie liczą się jako drugi post dnia.
-    const tegoDnia = wszystkie.filter((p) => p.id !== post.id && p.id !== post.zastepuje && p.zastapiony !== post.id && p.date === post.date && p.type !== "story" && p.rubric !== "Start konta" && ["planned", "published"].includes(p.status));
+    const tegoDnia = wszystkie.filter((p) => p.id !== post.id && p.id !== post.zastepuje && p.zastapiony !== post.id && p.date === post.date && p.type !== "story" && p.type !== "reel" && p.rubric !== "Start konta" && ["planned", "published"].includes(p.status));
     if (tegoDnia.length) uwagi.push(`drugi post w feedzie tego dnia (rytm: jeden), razem z ${tegoDnia[0].id}`);
   }
   const dni = (Date.now() - Date.parse(`${post.date}T${post.time ?? "12:00"}:00+02:00`)) / 86_400_000;

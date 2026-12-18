@@ -41,7 +41,8 @@ To repozytorium jest działem Warszawa Official biura KMZ Macieja. Ta chmura nie
 |---|---|
 | pon. | „Za darmo”: 3 propozycje na tydzień (co jest za darmo, kiedy, czy wejściówka) |
 | wt. | „Z dzieckiem” albo „Miejsca” |
-| czw. | „Weekend u mnie”: karuzela, okładka (`cover`) + 5–9 slajdów `repost` z grafikami organizatorów (dorośli i rodziny na przemian), każdy z czarnym podpisem `title`/`sub`; pełne godziny i bilety w opisie |
+| czw. | „Weekend u mnie”: karuzela, okładka (`cover`) + 5–9 slajdów `repost` z grafikami organizatorów (dorośli i rodziny na przemian), każdy z czarnym podpisem `title`/`sub`; pełne godziny i bilety w opisie; do 31.01.2027 z pytaniem do obserwujących (niżej) |
+| sob. 11:00 | Rolka z trybu 3 (automat, bez muzyki z biblioteki; test do 31.01.2027, niżej) |
 | pt. | „Moje święta” (według kalendarza) albo „Miejsca” / „Wieczór bez dzieci” |
 | sob. lub nd. | „Z dzieckiem” albo „Warszawiacy” |
 
@@ -50,7 +51,13 @@ To repozytorium jest działem Warszawa Official biura KMZ Macieja. Ta chmura nie
 - **Mniejsze rzeczy przed dużymi instytucjami** (Maciej: „do filharmonii się chodzi raz na rok, a mniejsze rzeczy są w cenie”): warsztaty, darmowe pokazy, pracownie, dzielnicowe domy kultury, biblioteki, małe kina i teatry, inicjatywy sąsiedzkie. Duża instytucja (Filharmonia, Teatr Wielki, Zachęta, MNW, Kopernik) najwyżej 2 pozycje na karuzelę i tylko z czymś wyjątkowym (premiera, ostatni raz, za darmo). Źródła: `docs/RESEARCH.md`, „Domy kultury i mali organizatorzy”.
 - **Raz w miesiącu karuzela „cały miesiąc”** (lista na kilka tygodni, np. darmowe wejścia, zapisy, cykle): to jedyna treść, którą ludzie zapisywali.
 - **„Weekend u mnie” zostaje rdzeniem** (10 z 12 udostępnień w pierwszym miesiącu).
-- **Rolki 1–2 w tygodniu przez 4 tygodnie** (do 14.12), potem ocena w raporcie; jedna rolka to za mało, by oceniać format.
+- ~~Rolki 1–2 w tygodniu przez 4 tygodnie (do 14.12)~~: test nie dał danych, bo z pięciu przygotowanych rolek wyszła jedna (czekały na muzykę od właściciela). Zastępuje go test niżej.
+
+**Test od 18.12.2026 do 31.01.2027** (Maciej 18.12, z:4199 biura KMZ, po audycie konta: „Przyjmuję i zlecam: Zmienić zasady automatu: rolki bez muzyki publikowane automatem i pytanie w czwartkowej karuzeli, test 4–6 tygodni”):
+- **Rolki wychodzą automatem, bez muzyki z biblioteki Instagrama** (API jej nie dodaje). Właściciel niczego nie publikuje ręcznie; ma weto w panelu jak przy każdym poście. Tryb 3 niżej.
+- **Czwartkowa karuzela „Weekend u mnie” zadaje jedno pytanie do obserwujących** (zasady treści, punkt 3). Tylko ten slot: pozostałe posty bez zmian, żeby było widać, co zadziałało.
+- Zakaz „zapisz”, „udostępnij”, „link w bio” zostaje we wszystkich postach.
+- **Ocena:** w raporcie tygodnia z poniedziałku 18.01.2027 (po 4 tygodniach) i końcowa 1.02.2027 (po 6): zasięg rolek, w tym do nieobserwujących (`stats.mjs`), liczba opublikowanych rolek, komentarze pod czwartkowymi karuzelami w porównaniu z listopadem (prawie zawsze 0), zmiana liczby obserwujących. Wniosek w 2–4 zdaniach: zostawić, zmienić czy wrócić do starego. Po 31.01 zasady testu obowiązują dalej, dopóki właściciel nie zdecyduje inaczej.
 
 Relacje: według możliwości API (obraz bez naklejek), „Dziś u mnie”. W dzień uroczysty rubryka ustępuje materiałowi pamięci.
 
@@ -65,6 +72,7 @@ Relacje: według możliwości API (obraz bez naklejek), „Dziś u mnie”. W dz
    - opcjonalnie jedno zdanie z pazurem na koniec listy,
    - pusta linia, 1–2 zdania po angielsku („This weekend in Warsaw: …”),
    - na końcu `#warszawa #warszawaofficial`. Bez „zapisz”, „udostępnij”, „link w bio”.
+   - **Czwartkowa karuzela „Weekend u mnie”: jedno pytanie do obserwujących** (test do 31.01.2027, wyżej): ostatni akapit przed częścią po angielsku, w głosie Warszawy, krótkie, na które łatwo odpowiedzieć jednym słowem albo nazwą miejsca („A Wy dokąd w sobotę: lutnicy na Pradze czy tyrolka u Norblina?”, „Która pozycja wygrywa u Was?”). Pytanie za każdym razem inne i z konkretu tego weekendu, bez próśb o zapisanie, udostępnienie czy oznaczanie znajomych. Kontrola zgłasza karuzelę bez pytania. Odpowiedzi w komentarzach czyta raport tygodnia; automat na nie nie odpowiada.
    - Rolka: nagłówek z emotką, potem lista 3–5 wydarzeń z rolki jak wyżej (w kolejności klatek, krócej niż w karuzeli: co, gdzie, kiedy, `@organizatora`), bez puenty, potem EN i hasztagi; razem do ok. 800 znaków.
    - Jak u wzoru: każde konto z „@” (klikalne, powiadamia organizatora, a ten często udostępnia post w relacji). Uwaga: Business Discovery usuwa „@” z cudzych opisów, więc w danych z API konta wzoru wyglądają na gołe nazwy.
 4. **Materiały innych profili** (decyzja właściciela 14.10): zdjęcia i grafiki organizatora z oznaczeniem autora w opisie i na zdjęciu; gdy organizator się sprzeciwi, post znika tego samego dnia. Nie przerabiaj cudzych grafik poza kadrowaniem i napisem.
@@ -100,8 +108,8 @@ Właściciel 23.10.2026: „reaserchujemy wszystko, wybieramy najbardziej pasuj�
 6. Wyrenderuj grafiki nowych i zmienionych postów, obejrzyj każdy PNG (Read), popraw długość napisu. `node tools/kontrola.mjs`: popraw każdą uwagę albo świadomie zostaw (panel KMZ pokazuje je przy poście). Potem `node tools/plan.mjs` (spis kolejki `plan.json`, miniatury `media/mini/`, uwagi dla panelu KMZ), commit i push na `main`.
 7. Wynik: `node tools/biuro.mjs plan ok "Plan na 5 publikacji do DD.MM gotowy: <ile nowych>, <ile zmienionych>; <najważniejsza zmiana>"`. **Właściciel ma weto w panelu KMZ („Wstrzymaj”, „Wznów”, „Zmień…”), brak reakcji = publikacja** (decyzja 14.10). Nie pisz „odpisz tutaj”.
 
-### Tryb 3: rolki z modną muzyką (półautomat)
-Raz w tygodniu 1–2 rolki: pionowe klipy lub obrazy z napisem w stylu konta, gotowy opis i lista oznaczeń w `reels/RRRR-MM-DD-<slug>/`.
+### Tryb 3: rolki (automat, bez muzyki z biblioteki)
+Raz w tygodniu (piątek rano) rolka: pionowe klipy lub obrazy z napisem w stylu konta i gotowy opis w `reels/RRRR-MM-DD-<slug>/`. Od 18.12.2026 rolka idzie do kolejki i wychodzi sama (test do 31.01.2027, sekcja „Rubryki i rytm”).
 
 **Rolka pokazuje 3–5 różnych wydarzeń, nigdy jedno** (Maciej 30.10: „rolki powinny być na kilka wydarzeń, nie na jedno bo są wtedy nudne”):
 - pierwsza klatka to zapowiedź z liczbą i datą: `title` „4 pomysły\nna weekend”, `sub` „31.10–1.11”, na zdjęciu najciekawszego z wydarzeń,
@@ -109,10 +117,11 @@ Raz w tygodniu 1–2 rolki: pionowe klipy lub obrazy z napisem w stylu konta, go
 - wydarzenia różne (dorośli i rodziny na przemian, różne dzielnice), każde potwierdzone u organizatora; przy dwóch rolkach w tygodniu żadne wydarzenie nie powtarza się w obu,
 - **co najmniej 3 z 5 wydarzeń spoza postów z tego tygodnia** (Maciej 13.11: rolka „5 pomysłów na weekend” powtarzała karuzelę „6 pomysłów na weekend”): karuzela daje najważniejsze, rolka drugi zestaw pomysłów, więc w piątek research szuka nowych pozycji na ten weekend; kontrola liczy powtórki z postami z 7 dni przed rolką,
 - mniej niż 3 potwierdzone wydarzenia na weekend: rolki nie robisz i piszesz to w wyniku,
+- **co najmniej 3 wydarzenia trwają jeszcze w chwili publikacji** (sobota 11:00): rzeczy tylko na piątek do rolki nie wchodzą,
 - przed commitem `node tools/kontrola.mjs reels/<katalog>/rolka.json` i popraw uwagi,
 - rolki z wcześniejszych tygodni (jedno wydarzenie w kilku ujęciach) nie są już wzorem.
 
-Nie publikujesz rolek: właściciel dodaje w aplikacji popularny utwór albo szablon i publikuje sam. W ostatniej odpowiedzi podaj link do katalogu. Bez powiadomienia na telefon: rolki czekają na właściciela, więc wynik trafia do panelu ze statusem `czeka`, linkiem do `rolka.mp4` i datą ważności (`--wazne-do`: początek ostatniego wydarzenia z rolki).
+**Publikacja automatem.** Po kontroli i obejrzeniu wideo (klatki z `okladka.jpg` i kilka z `rolka.mp4`): `node tools/reel.mjs --do-kolejki reels/<katalog> "RRRR-MM-DD 11:00"` z najbliższą sobotą. Skrypt kopiuje wideo i okładkę do `media/video/` i zakłada `queue/<id>.json` (typ `reel`, `planned`); potem `node tools/plan.mjs`, commit i push na `main`. Od tej chwili rolka jest w planie w panelu KMZ (okładka i opis), a właściciel ma na weto co najmniej 12 godzin (zasada z 19.10); tryb 1 publikuje ją w sobotę o 11:00 jak każdy post, razem z postem dnia, jeśli jest. Rolka nie zajmuje miejsca posta w rytmie. Muzyki nie dodajemy (API nie ma dostępu do biblioteki Instagrama); wideo ma cichą ścieżkę dźwięku. Pole `collab` działa także w rolce (te same zasady co w karuzeli). Rolki przygotowane, ale nieopublikowane przed 18.12 nie wracają do kolejki.
 
 ### Wynik do biura KMZ (ostatni krok trybów 1, 2 i 3)
 Na końcu każdego trybu, zawsze (także gdy nic nie opublikowano albo był błąd): `node tools/biuro.mjs <publikacja|research|plan|rolki> <ok|blad|czeka> "wynik: co dokładnie się zmieniło albo wymaga decyzji, z liczbami" [permalink] [--material-plik plik | --material "tekst"] [--wazne-do "RRRR-MM-DD HH:MM"]`. Panel KMZ i IGOR widzą wynik od razu (wcześniej dopiero rano). Zdanie bez danych osobowych; błąd: przyczyna i co zrobić. To jedyna droga wyniku do Macieja: bez powiadomień na telefon.
@@ -126,7 +135,7 @@ Na końcu każdego trybu, zawsze (także gdy nic nie opublikowano albo był bł�
 - Plan: `ok` z liczbą nowych i zmienionych postów i najważniejszą zmianą; plan to nie propozycja, posty idą bez reakcji.
 - **Data ważności każdej karty `czeka`:** `--wazne-do "RRRR-MM-DD HH:MM"` (czas polski) = chwila, po której decyzja Macieja nic już nie zmienia; po niej panel KMZ sam zamyka kartę, zamiast zostawić ją wiszącą. Rolka: początek ostatniego wydarzenia z rolki (np. „4 pomysły na weekend 31.10–1.11” z ostatnim spektaklem w niedzielę o 16:00 → `"2026-11-01 16:00"`). Post (publikacja albo plan, pytanie o jeden post): `date` i `time` tego posta. Pytanie o cały plan: godzina ostatniej publikacji planu. Inna sprawa: chwila, po której odpowiedź jest bez znaczenia, najpóźniej za 7 dni. Data w przeszłości albo dalej niż 62 dni: skrypt jej nie wyśle i ostrzeże. Karta `czeka` bez daty jest ważna 7 dni (rolka bez daty: do niedzieli po dacie rolki, 18:00), więc datę podawaj zawsze, bo tylko Ty znasz właściwą. Decyzja właściciela z 26.10.2026 (D-200 biura): „jeśli jest zadanie przejrzeć publikację, nic tam nie kliknę, a ta publikacja już zostanie opublikowana, to to zadanie raczej powinno się usunąć a nie wisieć”.
 - **Karta o zmianie w repozytorium (PR):** link to pełny adres `https://github.com/<właściciel>/<repozytorium>/pull/<numer>`, nigdy sam numer; po nim biuro rozpoznaje PR i zamyka kartę po scaleniu.
-- Rolki: `czeka` z linkiem do `rolka.mp4` (Maciej publikuje je sam) i `--wazne-do`, bez `--krok` („Tak” w panelu otwiera `rolka.mp4`).
+- Rolki (od 18.12.2026): `ok` z treścią wyniku „Rolka „<nagłówek>” w planie na sob. DD.12 11:00: <3–5 wydarzeń krótko>”, link do `rolka.mp4` i `--material` z pełnym opisem rolki; nie `czeka`, bo rolka wychodzi sama, a weto jest w planie. Publikację rolki zgłasza tryb 1 jak każdy post.
 - Brak zgody (`czeka`, zasada „Brak zgody” wyżej): dopisz `--pytanie "Czy <to, na co brak zgody>?" --krok "Warszawa <zrobi to po zgodzie, jednym zdaniem>" --wazne-do "…"`, żeby Maciej mógł zgodzić się jednym kliknięciem w panelu (z krokiem „Tak” zleca go działowi Warszawa).
 - Pomysł: ostatnie zdanie wyniku, „Pomysł: …” (jedno zdanie, w granicy 300 znaków całości).
 
@@ -153,3 +162,5 @@ Na końcu każdego trybu, zawsze (także gdy nic nie opublikowano albo był bł�
   "caption": "…"
 }
 ```
+
+Rolka w kolejce (zakłada ją `tools/reel.mjs --do-kolejki`, ręcznie nie pisz): te same pola co w `reels/<katalog>/rolka.json`, do tego `"type": "reel"`, `"video": "<id>.mp4"` (plik w `media/video/`, obok okładka `<id>.jpg`), `"reel": "reels/<katalog>"`, `date` i `time` publikacji.
