@@ -32,7 +32,7 @@ Tabela postów obejmuje 21 dni, liczby narastające: ↺ post sprzed tego tygodn
 
 ER = (polubienia + komentarze) / obserwujący. Wnioski dopisz pod tabelą, oddzielając je od liczb.
 
-**Wnioski (interpretacja, nie liczby):** Zasięg konta wrócił do ok. 260 po skoku do 517 tydzień wcześniej, więc tamten skok był jednorazowy. „Weekend u mnie” z 17.12 jest najlepszy w tygodniu (165 zasięgu, 2 komentarze, zapis) i to pierwsze komentarze pod tą serią od dawna; od czwartku 7.01 ta karuzela kończy się pytaniem do obserwujących (test do 31.01), więc komentarze będą głównym miernikiem. Poniedziałkowe „Za darmo” (76) i wtorkowe „Z dzieckiem” z 15.12 (55) wypadły słabo, a karuzela „cały miesiąc” z 30.11 nadal rośnie (277 zasięgu po trzech tygodniach), co potwierdza, że listy na dłużej niosą się najlepiej. Liczba obserwujących stoi w miejscu (6985, −4).
+**Wnioski (interpretacja, nie liczby):** Zasięg konta wrócił do ok. 260 po skoku do 517 tydzień wcześniej, więc tamten skok był jednorazowy. „Weekend u mnie” z 17.12 jest najlepszy w tygodniu (165 zasięgu, 2 komentarze, zapis) i to pierwsze komentarze pod tą serią od dawna; od czwartku 31.12 ta karuzela kończy się pytaniem do obserwujących (test do 31.01), więc komentarze będą głównym miernikiem. Poniedziałkowe „Za darmo” (76) i wtorkowe „Z dzieckiem” z 15.12 (55) wypadły słabo, a karuzela „cały miesiąc” z 30.11 nadal rośnie (277 zasięgu po trzech tygodniach), co potwierdza, że listy na dłużej niosą się najlepiej. Liczba obserwujących stoi w miejscu (6985, −4).
 
 ## 2026-12-07 – 2026-12-14
 
