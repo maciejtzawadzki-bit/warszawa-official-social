@@ -2,6 +2,38 @@
 
 Najnowszy na górze. Liczby z Instagram Graph API (`node tools/stats.mjs --write`).
 
+## 2026-12-14 – 2026-12-21
+
+Obserwujący: **6985** (-4 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 6, NON_FOLLOWER 9), postów łącznie 273.
+
+| Konto, ostatnie dni | wartość |
+|---|---|
+| zasięg (konta) | 262 |
+| wyświetlenia | 776 |
+| konta zaangażowane | 13 |
+| interakcje | 18 |
+| wejścia na profil | 23 |
+
+| data | typ | początek opisu | ❤️ | 💬 | zapisy | udost. | zasięg | ER | post |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 | carousel_album | Co u mnie w weekend? Balkon Bristolu śpiewa, a Kap | 6 | 2 | 1 | 0 | 165 | 0,11% | [link](https://www.instagram.com/p/DhDrY_CjUze/) |
+| 2026-12-15 | carousel_album | Gwiazdka na Ochocie, opowieści w Dorożkarni i reni | 2 | 1 | 0 | 0 | 55 | 0,04% | [link](https://www.instagram.com/p/Dg-hxvODvWc/) |
+| 2026-12-14 | carousel_album | Tomasz Raczek, filc i kolędy na Saskiej Kępie, wsz | 3 | 0 | 0 | 0 | 76 | 0,04% | [link](https://www.instagram.com/p/Dg7M78uDohP/) |
+| 2026-12-10 ↺ | carousel_album | Co u mnie w weekend? Legia pod reflektorami i Mikr | 5 | 0 | 0 | 1 | 152 | 0,07% | [link](https://www.instagram.com/p/Dgxrm1Mn8vi/) |
+| 2026-12-09 ↺ | carousel_album | Kasety, mewy i ozdoby z odzysku, a portfel zostaje | 2 | 0 | 0 | 1 | 181 | 0,03% | [link](https://www.instagram.com/p/DguU9KMnd9y/) |
+| 2026-12-08 ↺ | carousel_album | Bałwanek na Grochowie i wełniane nuty na Starówce  | 4 | 0 | 0 | 0 | 233 | 0,06% | [link](https://www.instagram.com/p/DgsgN-nGMX-/) |
+| 2026-12-03 ↺ | carousel_album | Co u mnie w weekend? Sinatra na Białołęce i Mikoła | 6 | 0 | 2 | 0 | 128 | 0,09% | [link](https://www.instagram.com/p/DgfoY0rHZYB/) |
+| 2026-12-01 ↺ | carousel_album | Elfy w Pałacu Staszica i balet pod choinką na Bród | 1 | 0 | 0 | 0 | 72 | 0,01% | [link](https://www.instagram.com/p/Dgaetbdj6u5/) |
+| 2026-11-30 ↺ | carousel_album | Grudzień za zero złotych: kino, bazar, trzy wystaw | 6 | 0 | 2 | 2 | 277 | 0,09% | [link](https://www.instagram.com/p/DgXJ538oAnr/) |
+
+Publiczność zaangażowana: niedostępna (Instagram pokazuje ją od 100 zaangażowanych osób).
+
+Tabela postów obejmuje 21 dni, liczby narastające: ↺ post sprzed tego tygodnia (zmierzony ponownie), ⏳ post młodszy niż doba (liczby jeszcze rosną).
+
+ER = (polubienia + komentarze) / obserwujący. Wnioski dopisz pod tabelą, oddzielając je od liczb.
+
+**Wnioski (interpretacja, nie liczby):** Zasięg konta wrócił do ok. 260 po skoku do 517 tydzień wcześniej, więc tamten skok był jednorazowy. „Weekend u mnie” z 17.12 jest najlepszy w tygodniu (165 zasięgu, 2 komentarze, zapis) i to pierwsze komentarze pod tą serią od dawna; od czwartku 7.01 ta karuzela kończy się pytaniem do obserwujących (test do 31.01), więc komentarze będą głównym miernikiem. Poniedziałkowe „Za darmo” (76) i wtorkowe „Z dzieckiem” z 15.12 (55) wypadły słabo, a karuzela „cały miesiąc” z 30.11 nadal rośnie (277 zasięgu po trzech tygodniach), co potwierdza, że listy na dłużej niosą się najlepiej. Liczba obserwujących stoi w miejscu (6985, −4).
+
 ## 2026-12-07 – 2026-12-14
 
 Obserwujący: **6989** (+1 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 5, NON_FOLLOWER 3), postów łącznie 267.
