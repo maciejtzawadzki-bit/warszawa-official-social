@@ -1,0 +1,24 @@
+{
+  "id": "2027-01-04-za-darmo",
+  "date": "2027-01-04",
+  "time": "11:00",
+  "type": "carousel",
+  "status": "planned",
+  "rubric": "Za darmo",
+  "research": "research/2026-12-22.md",
+  "source": [
+    "https://wck-wola.pl/repertuar/retro-potancowka-u-hipolita-8/",
+    "https://wck-wola.pl/repertuar/dzikie-koledowanie/",
+    "https://kulturawilanow.pl/events/xxii-wilanowski-choralny-wieczor-koledowy/",
+    "https://kulturawilanow.pl/events/koledowanie-w-sw-annie/"
+  ],
+  "tags": ["@wolskie.centrum.kultury", "@centrum_kultury_wilanow"],
+  "collab": ["@wolskie.centrum.kultury", "@centrum_kultury_wilanow"],
+  "slides": [
+    { "layout": "cover", "image": "media/zrodla/2027-01-04-koledowanie.jpg", "tags": ["@wolskie.centrum.kultury"], "num": "3", "title": "rzeczy\nza darmo\nw Warszawie\n9–10.01" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-04-potancowka.jpg", "credit": "@wolskie.centrum.kultury", "tags": ["@wolskie.centrum.kultury"], "title": "retro potańcówka w kamienicy na Woli", "sub": "pt. 9.01, 18:00 · Górczewska 15 · wstęp wolny" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-04-koledowanie.jpg", "credit": "@wolskie.centrum.kultury", "tags": ["@wolskie.centrum.kultury"], "title": "kolędnicy z Dzikim Zielem po podwórkach", "sub": "nd. 10.01, 15:00 · Wolska 46/48 · wstęp wolny" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-04-chory.jpg", "credit": "@centrum_kultury_wilanow", "tags": ["@centrum_kultury_wilanow"], "title": "300 głosów kolęduje w Powsinie", "sub": "nd. 10.01, 15:30 · Przyczółkowa 29 · wstęp wolny" }
+  ],
+  "caption": "Potańcówka na Woli i trzysta głosów w Powsinie, wszystko bez biletów 💃\n\n💃 Retro potańcówka u Hipolita w Otwartej Kolonii Wolskiego Centrum Kultury, ul. Górczewska 15: pt. 9.01, 18:00, wstęp wolny @wolskie.centrum.kultury\n\n🎶 „Dzikie Kolędowanie”: sąsiedzkie kolędowanie z zespołem Dzikie Ziele po wolskich podwórkach, start w Wolskiej Mozaice, ul. Wolska 46/48: nd. 10.01, 15:00, wstęp wolny @wolskie.centrum.kultury\n\n🎄 XXII Wilanowski Chóralny Wieczór Kolędowy, ponad 300 wykonawców w Sanktuarium Matki Bożej Tęskniącej w Powsinie, ul. Przyczółkowa 29: nd. 10.01, 15:30, wstęp wolny @centrum_kultury_wilanow\n\nTego samego wieczoru, ok. 18:50, jeszcze kolędowanie w wilanowskiej kolegiacie św. Anny, ul. Kolegiacka 1, też bez biletów.\n\nFree in Warsaw this week: a retro dance night in Wola, carol singing in Wola's courtyards and a 300-voice carol evening in Powsin.\n\n#warszawa #warszawaofficial"
+}

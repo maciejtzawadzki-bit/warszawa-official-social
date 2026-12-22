@@ -5,26 +5,89 @@
   "type": "carousel",
   "status": "planned",
   "rubric": "Weekend u mnie",
-  "research": "research/2026-12-21.md",
+  "research": "research/2026-12-22.md",
   "source": [
     "https://lumagica.pl/",
     "https://lumagica.pl/bilety",
     "https://dsh.waw.pl/program/meluzyny-z-wielkiej-plyty/",
     "https://dsh.waw.pl/news/styczen-2027-w-dsh/",
-    "https://warszawa19115.pl/-/%C5%9Awi%C4%99ta-w-warszawie-2026",
-    "https://swiateczny-tramwaj.tw.waw.pl/",
     "https://muzeumazji.pl/wizyta/",
-    "https://teatrguliwer.pl/repertuar/2027/01/"
+    "https://teatrguliwer.pl/repertuar/2027/01/",
+    "https://teatrbaj.pl/repertuar/karlsson-z-dachu/",
+    "https://teatrbaj.pl/bilety/"
   ],
-  "tags": ["@lumagica_warszawa", "@dsh.waw.pl", "@tramwaje_warszawskie", "@muzeumazji", "@teatrguliwer"],
-  "collab": ["@dsh.waw.pl", "@muzeumazji", "@lumagica_warszawa"],
+  "tags": [
+    "@lumagica_warszawa",
+    "@dsh.waw.pl",
+    "@teatrbaj",
+    "@muzeumazji",
+    "@teatrguliwer"
+  ],
+  "collab": [
+    "@dsh.waw.pl",
+    "@muzeumazji",
+    "@lumagica_warszawa"
+  ],
   "slides": [
-    { "layout": "cover", "ig": "@tramwaje_warszawskie/Dg7HE0uNpFX#3", "tags": ["@tramwaje_warszawskie"], "num": "5", "title": "pomysłów\nna pierwszy\nweekend roku\n1–3.01" },
-    { "layout": "repost", "ig": "@lumagica_warszawa/DhJCUENxQ--", "credit": "@lumagica_warszawa", "tags": ["@lumagica_warszawa"], "title": "ogród świateł w Botanicznym", "sub": "pt.–nd. 16:00–21:00 · Al. Ujazdowskie 4 · od 35 zł" },
-    { "layout": "repost", "image": "media/zrodla/2026-12-31-meluzyny.jpg", "credit": "@dsh.waw.pl", "tags": ["@dsh.waw.pl"], "title": "Kora i Jeżowska na wystawie w DSH", "sub": "sob.–nd. 12:00–20:00 · Karowa 20 · wstęp wolny" },
-    { "layout": "repost", "ig": "@tramwaje_warszawskie/Dg7HE0uNpFX#1", "credit": "@tramwaje_warszawskie", "tags": ["@tramwaje_warszawskie"], "title": "tramwaj z Mikołajem i kolędami", "sub": "sob.–nd. 11–21 · z pl. Narutowicza · 0 zł, rezerwacja" },
-    { "layout": "repost", "ig": "@muzeumazji/Dgfw703Ko8o#6", "credit": "@muzeumazji", "tags": ["@muzeumazji"], "title": "Jedwabny Szlak z przewodnikiem", "sub": "sob. 14:00 · Muzeum Azji, Solec 24 · bilet 20 zł" },
-    { "layout": "repost", "image": "media/zrodla/2026-12-10-guliwer.jpg", "credit": "@teatrguliwer", "tags": ["@teatrguliwer"], "title": "„jaśniej!” w Teatrze Guliwer", "sub": "sob. 17:00, nd. 11:00 · Różana 16 · 45–55 zł" }
+    {
+      "layout": "cover",
+      "ig": "@muzeumazji/Dgfw703Ko8o#6",
+      "tags": [
+        "@muzeumazji"
+      ],
+      "num": "5",
+      "title": "pomysłów\nna pierwszy\nweekend roku\n1–3.01"
+    },
+    {
+      "layout": "repost",
+      "ig": "@lumagica_warszawa/DhJCUENxQ--",
+      "credit": "@lumagica_warszawa",
+      "tags": [
+        "@lumagica_warszawa"
+      ],
+      "title": "ogród świateł w Botanicznym",
+      "sub": "pt.–nd. 16:00–21:00 · Al. Ujazdowskie 4 · od 35 zł"
+    },
+    {
+      "layout": "repost",
+      "image": "media/zrodla/2026-12-31-meluzyny.jpg",
+      "credit": "@dsh.waw.pl",
+      "tags": [
+        "@dsh.waw.pl"
+      ],
+      "title": "Kora i Jeżowska na wystawie w DSH",
+      "sub": "sob.–nd. 12:00–20:00 · Karowa 20 · wstęp wolny"
+    },
+    {
+      "layout": "repost",
+      "image": "media/zrodla/2026-12-23-karlsson.jpg",
+      "credit": "@teatrbaj",
+      "tags": [
+        "@teatrbaj"
+      ],
+      "title": "Karlsson z Dachu w Teatrze Baj",
+      "sub": "sob. 15:00 i 17:00, nd. 11:00 · Jagiellońska 28 · 49 zł"
+    },
+    {
+      "layout": "repost",
+      "ig": "@muzeumazji/Dgfw703Ko8o#6",
+      "credit": "@muzeumazji",
+      "tags": [
+        "@muzeumazji"
+      ],
+      "title": "Jedwabny Szlak z przewodnikiem",
+      "sub": "sob. 14:00 · Muzeum Azji, Solec 24 · bilet 20 zł"
+    },
+    {
+      "layout": "repost",
+      "image": "media/zrodla/2026-12-10-guliwer.jpg",
+      "credit": "@teatrguliwer",
+      "tags": [
+        "@teatrguliwer"
+      ],
+      "title": "„jaśniej!” w Teatrze Guliwer",
+      "sub": "sob. 17:00, nd. 11:00 · Różana 16 · 45–55 zł"
+    }
   ],
-  "caption": "Co u mnie w weekend? Tramwaj z reniferem i Meluzyny z wielkiej płyty 🚋\n\n🦁 MagicznyBotaniczny, ogród świateł „Barwy Egzotyki” w Ogrodzie Botanicznym UW, Al. Ujazdowskie 4: pt.–nd. 1–3.01, 16:00–21:00 (także w Nowy Rok), 47 zł, ulgowy 35 zł, dzieci do 6 lat bez biletu, gra terenowa dla dzieci 4–12 lat @lumagica_warszawa\n\n🎤 „Meluzyny z wielkiej płyty”, wystawa o gwiazdach polskiej piosenki od Trojanowskiej i Kory po Jeżowską, Dom Spotkań z Historią, ul. Karowa 20: sob. i nd. 2–3.01, 12:00–20:00, wstęp wolny, 1.01 zamknięte @dsh.waw.pl\n\n🚋 Tramwaj Świąteczny z Mikołajem, ostatni weekend kursów: sob. i nd. 2–3.01 co godzinę 11:00–21:00 z przystanku pl. Narutowicza 14, ok. 30 minut, w weekend przy pianinie kolędy, za darmo po rezerwacji na stronie tramwaju @tramwaje_warszawskie\n\n🧭 „Podróże na wschód” z przewodnikiem w Muzeum Azji i Pacyfiku, ul. Solec 24: sob. 2.01, 14:00, oprowadzanie w cenie biletu 20 zł, ulgowy 12 zł, dzieci do 7 lat bez biletu, 1.01 zamknięte @muzeumazji\n\n⭐ „jaśniej! gwiazda, która nie chciała być pierwsza” w Teatrze Guliwer, ul. Różana 16: sob. 2.01, 17:00 i nd. 3.01, 11:00, od 5 lat, 45–55 zł @teatrguliwer\n\nA Wy na start roku: tramwaj z Mikołajem czy Kora na Karowej?\n\nThe first weekend of 2027 in Warsaw: a light garden at the University Botanic Garden, a free exhibition on Polish pop divas at DSH, a free Christmas tram with Santa, a guided tour at the Asia and Pacific Museum and a star show at Teatr Guliwer.\n\n#warszawa #warszawaofficial"
+  "caption": "Co u mnie w weekend? Karlsson z dachu i Meluzyny z wielkiej płyty 🎤\n\n🦁 MagicznyBotaniczny, ogród świateł „Barwy Egzotyki” w Ogrodzie Botanicznym UW, Al. Ujazdowskie 4: pt.–nd. 1–3.01, 16:00–21:00 (także w Nowy Rok), 47 zł, ulgowy 35 zł, dzieci do 6 lat bez biletu, gra terenowa dla dzieci 4–12 lat @lumagica_warszawa\n\n🎤 „Meluzyny z wielkiej płyty”, wystawa o gwiazdach polskiej piosenki od Trojanowskiej i Kory po Jeżowską, Dom Spotkań z Historią, ul. Karowa 20: sob. i nd. 2–3.01, 12:00–20:00, wstęp wolny, 1.01 zamknięte @dsh.waw.pl\n\n🚀 „Karlsson z Dachu” według Astrid Lindgren w Teatrze Baj, ul. Jagiellońska 28: sob. 2.01, 15:00 i 17:00, nd. 3.01, 11:00, od 5 lat, 49 zł @teatrbaj\n\n🧭 „Podróże na wschód” z przewodnikiem w Muzeum Azji i Pacyfiku, ul. Solec 24: sob. 2.01, 14:00, oprowadzanie w cenie biletu 20 zł, ulgowy 12 zł, dzieci do 7 lat bez biletu, 1.01 zamknięte @muzeumazji\n\n⭐ „jaśniej! gwiazda, która nie chciała być pierwsza” w Teatrze Guliwer, ul. Różana 16: sob. 2.01, 17:00 i nd. 3.01, 11:00, od 5 lat, 45–55 zł @teatrguliwer\n\nA Wy na start roku: Karlsson na Pradze czy Kora na Karowej?\n\nThe first weekend of 2027 in Warsaw: a light garden at the University Botanic Garden, a free exhibition on Polish pop divas at DSH, Karlsson-on-the-Roof at Teatr Baj, a guided tour at the Asia and Pacific Museum and a star show at Teatr Guliwer.\n\n#warszawa #warszawaofficial"
 }
