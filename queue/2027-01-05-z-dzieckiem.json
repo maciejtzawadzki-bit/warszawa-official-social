@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-05-z-dzieckiem",
+  "date": "2027-01-05",
+  "time": "18:00",
+  "type": "carousel",
+  "status": "planned",
+  "rubric": "Z dzieckiem",
+  "research": "research/2026-12-24.md",
+  "source": [
+    "https://teatrmalegowidza.pl/event/ulotne/",
+    "https://teatrguliwer.pl/spektakl/kocia-szajka-i-duchy-w-teatrze/",
+    "https://teatrbaj.pl/repertuar/dziadek-do-orzechow/",
+    "https://teatrbaj.pl/bilety/",
+    "https://kulturawilanow.pl/events/wilanowski-poranek-muzyczny-gonione-nuty/"
+  ],
+  "tags": ["@teatr_malego_widza", "@teatrguliwer", "@teatrbaj", "@centrum_kultury_wilanow"],
+  "collab": ["@teatr_malego_widza", "@centrum_kultury_wilanow", "@teatrbaj"],
+  "slides": [
+    { "layout": "cover", "image": "media/zrodla/2027-01-05-ulotne.jpg", "tags": ["@teatr_malego_widza"], "num": "4", "title": "pomysły\nz dzieckiem\n9–10.01" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-05-ulotne.jpg", "credit": "@teatr_malego_widza", "tags": ["@teatr_malego_widza"], "title": "teatr na pierwszy raz, dla dzieci 1–5", "sub": "sob.–nd. 10, 12, 14, 16 · Jezuicka 4 · 60 zł" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-05-kocia.jpg", "credit": "@teatrguliwer", "tags": ["@teatrguliwer"], "title": "Kocia Szajka i duchy w teatrze", "sub": "sob. 9.01, 15:00 · Teatr Guliwer · 45–55 zł" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-05-dziadek.jpg", "credit": "@teatrbaj", "tags": ["@teatrbaj"], "title": "„Dziadek do orzechów” z lalkami", "sub": "sob. 17:00, nd. 11:30 · Teatr Baj · 49 zł" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-05-nuty.jpg", "credit": "@centrum_kultury_wilanow", "tags": ["@centrum_kultury_wilanow"], "title": "poranek z muzyką i zabawą w Wilanowie", "sub": "nd. 10.01, 11:00 · Radosna 11 · dzieci 0 zł" }
+  ],
+  "caption": "Teatr dla roczniaków, koty z duchami i Dziadek do orzechów na drugi weekend stycznia 🧸\n\n🫧 „Ulotne”, spektakl na pierwszą wizytę w teatrze, światło, dźwięk i zabawa po przedstawieniu, Teatr Małego Widza, Scena na Jezuickiej, ul. Jezuicka 4 (wejście od Brzozowej): sob. 9.01 i nd. 10.01, 10:00, 12:00, 14:00 i 16:00, dla dzieci 1–5 lat, 60 zł, bilet ma każdy widz, także opiekun @teatr_malego_widza\n\n🐈 „Kocia Szajka i duchy w teatrze”, Teatr Guliwer, ul. Różana 16: sob. 9.01, 15:00, spektakl z audiodeskrypcją, od 6 lat, 45–55 zł; pozostałe terminy tego weekendu już wyprzedane @teatrguliwer\n\n🎄 „Dziadek do orzechów” z lalkami, Teatr Baj, ul. Jagiellońska 28: sob. 9.01, 17:00 i nd. 10.01, 11:30, od 7 lat, 49 zł @teatrbaj\n\n🎻 Wilanowski Poranek Muzyczny „Gonione nuty”, muzyka tradycyjna i zabawy dla całej rodziny, Międzypokoleniowe Centrum Edukacji, ul. Radosna 11: nd. 10.01, 11:00, wejściówki, dzieci bezpłatnie, dorośli 10 zł @centrum_kultury_wilanow\n\nChoinki jeszcze stoją, a ja już wiem, gdzie spędzić pierwszy wolny weekend bez gości.\n\nWith kids in Warsaw on 9–10 January: a first-theatre show for toddlers in the Old Town, cats and ghosts at Teatr Guliwer, a puppet Nutcracker at Teatr Baj and a family music morning in Wilanów.\n\n#warszawa #warszawaofficial"
+}
