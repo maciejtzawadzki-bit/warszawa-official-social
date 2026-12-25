@@ -1,5 +1,5 @@
 {
-  "zaktualizowano": "2026-12-24T07:08:07.845Z",
+  "zaktualizowano": "2026-12-25T08:50:13.726Z",
   "posty": [
     {
       "id": "2026-10-15-wrocilam",
@@ -465,15 +465,7 @@
       "status": "published",
       "naglowek": "Co u mnie w weekend? Balkon Bristolu śpiewa, a Kapołka gra bluesa 🎸",
       "podpis": "Co u mnie w weekend? Balkon Bristolu śpiewa, a Kapołka gra bluesa 🎸\n\n🎻 Atom String Quartet i Roman Babik: jazzowy fortepian z improwizującym kwartetem smyczkowym w Pałacyku Konopackiego Domu Kultury Praga, ul. Strzelecka 11/13: pt. 18.12, 19:00, 40 zł\n\n🎁 „Świąteczne figle i psoty”, animacje z postaciami Teatru Sztuka Ciała w cyklu Mały Teatr Kępa, Prom Kultury Saska Kępa, ul. Brukselska 23: nd. 20.12, 12:00, 25 zł, dla całej rodziny @promkultury\n\n🎸 „40 lat na scenie”, jubileuszowy koncert Grzegorza Kapołki z gościnnym udziałem Lory Szafran, Ursynowskie Centrum Kultury „Alternatywy”, ul. Indiry Gandhi 9: nd. 20.12, 18:00, bilety w recepcji i online @alternatywy.art\n\n✨ Świąteczne koncerty na Krakowskim Przedmieściu, na scenie przy ul. Tokarzewskiego-Karaszewicza i z balkonu Hotelu Bristol: sob. 19.12 i nd. 20.12, 16:00–19:30, za darmo, z herbatą i piernikami @miasto_warszawa\n\n🏀 Legia Warszawa – Arriva Lotto Twarde Pierniki Toruń w PGE Basket Lidze, Hala OSiR Bemowo: sob. 19.12, 15:00, bilety od 40 zł (ulgowy w strefie zielonej), normalne 50–100 zł, dzieci do lat 3 bez miejsca za darmo. Pierniki niech zostaną w Toruniu, na Bemowie zjemy je po meczu @legiakosz\n\n🎨 Ostatni weekend wystawy „Polifonie” Tymka Borowskiego, portret orkiestry w Sinfonii Varsovii, ul. Grochowska 272: pt.–nd. 18–20.12, 12:00–21:00, wstęp wolny @sinfonia_varsovia\n\nPrezenty mogą poczekać do poniedziałku, ja w ten weekend wybieram widownię.\n\nThis weekend in Warsaw: jazz with a string quartet in Praga, a Christmas family show on Saska Kępa, Grzegorz Kapołka's 40th anniversary blues concert, free Christmas concerts on Krakowskie Przedmieście, Legia basketball at home and the last weekend of the free “Polifonie” exhibition.\n\n#warszawa #warszawaofficial",
-      "obrazy": [
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-17-weekend-u-mnie-01-d064aa91.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-17-weekend-u-mnie-02-2c1385cc.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-17-weekend-u-mnie-03-9f068309.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-17-weekend-u-mnie-04-0a5773b6.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-17-weekend-u-mnie-05-71c585af.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-17-weekend-u-mnie-06-b91ef402.jpg",
-        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/mini/2026-12-17-weekend-u-mnie-07-561f416c.jpg"
-      ],
+      "obrazy": [],
       "permalink": "https://www.instagram.com/p/DhDrY_CjUze/",
       "uwagi": []
     },
@@ -532,6 +524,23 @@
       ],
       "permalink": "https://www.instagram.com/p/DhTIeM7jb7m/",
       "uwagi": []
+    },
+    {
+      "id": "2026-12-25-4-pomysly-na-weekend",
+      "date": "2026-12-26",
+      "time": "11:00",
+      "type": "reel",
+      "rubric": "Weekend u mnie",
+      "status": "planned",
+      "naglowek": "Bazyliszek z lampek, Marilyn z dancingiem i szopki pod Zamkiem 🎞️",
+      "podpis": "Bazyliszek z lampek, Marilyn z dancingiem i szopki pod Zamkiem 🎞️\n\n✨ Iluminacja z legendami, pl. Zamkowy i Rynki: sob.–nd. od zmroku, za darmo @miasto_warszawa\n\n💃 „Pół żartem…” w Teatrze Capitol, Marszałkowska 115: sob. 19:00, napisy EN, potem dancing @teatrcapitolwarsaw\n\n🧒 Spacer śladami szopek, Muzeum Warszawy, Rynek Starego Miasta 42: nd. 14:00, 7–12 lat, 20 zł @muzeumwarszawy\n\n🎤 Kolędy z Łukaszem Zagrobelnym, kościół św. Jana z Dukli, Czerniakowska 2/4: nd. 19:00, wstęp wolny\n\nThis weekend in Warsaw: legends in lights, a comedy with English surtitles and a dance, a family nativity walk and a free carol concert.\n\n#warszawa #warszawaofficial",
+      "obrazy": [
+        "https://raw.githubusercontent.com/maciejtzawadzki-bit/warszawa-official-social/main/media/video/2026-12-25-4-pomysly-na-weekend.jpg"
+      ],
+      "permalink": null,
+      "uwagi": [
+        "pozycja bez @organizatora: Kolędy z Łukaszem Zagrobelnym, kościół …"
+      ]
     },
     {
       "id": "2026-12-28-za-darmo",
