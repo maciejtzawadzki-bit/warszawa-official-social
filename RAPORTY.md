@@ -2,6 +2,39 @@
 
 Najnowszy na górze. Liczby z Instagram Graph API (`node tools/stats.mjs --write`).
 
+## 2026-12-21 – 2026-12-28
+
+Obserwujący: **6985** (+0 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 4, NON_FOLLOWER 5), postów łącznie 278.
+
+| Konto, ostatnie dni | wartość |
+|---|---|
+| zasięg (konta) | 1688 |
+| wyświetlenia | 4221 |
+| konta zaangażowane | 55 |
+| interakcje | 72 |
+| wejścia na profil | 27 |
+
+| data | typ | początek opisu | ❤️ | 💬 | zapisy | udost. | zasięg | ER | post |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-26 | rolka | Bazyliszek z lampek, Marilyn z dancingiem i szopki | 0 | 0 | 0 | 0 | 93 | 0,00% | [link](https://www.instagram.com/reel/DhaGcv-hpwU/) |
+| 2026-12-23 | carousel_album | Karlsson, Bach i zabytkowe tramwaje: moje święta p | 8 | 0 | 1 | 0 | 190 | 0,11% | [link](https://www.instagram.com/p/DhTIeM7jb7m/) |
+| 2026-12-22 | carousel_album | Krawiec w chmurach i lira korbowa między świętami  | 9 | 2 | 1 | 2 | 357 | 0,16% | [link](https://www.instagram.com/p/DhQjWt6GpVQ/) |
+| 2026-12-21 | carousel_album | Darmowy Wyspiański, fontanny w Wigilię i pierogi n | 23 | 1 | 6 | 11 | 1225 | 0,34% | [link](https://www.instagram.com/p/DhNOekzF8BZ/) |
+| 2026-12-17 ↺ | carousel_album | Co u mnie w weekend? Balkon Bristolu śpiewa, a Kap | 6 | 2 | 1 | 1 | 211 | 0,11% | [link](https://www.instagram.com/p/DhDrY_CjUze/) |
+| 2026-12-15 ↺ | carousel_album | Gwiazdka na Ochocie, opowieści w Dorożkarni i reni | 2 | 1 | 0 | 0 | 71 | 0,04% | [link](https://www.instagram.com/p/Dg-hxvODvWc/) |
+| 2026-12-14 ↺ | carousel_album | Tomasz Raczek, filc i kolędy na Saskiej Kępie, wsz | 3 | 0 | 0 | 0 | 94 | 0,04% | [link](https://www.instagram.com/p/Dg7M78uDohP/) |
+| 2026-12-10 ↺ | carousel_album | Co u mnie w weekend? Legia pod reflektorami i Mikr | 5 | 0 | 0 | 1 | 159 | 0,07% | [link](https://www.instagram.com/p/Dgxrm1Mn8vi/) |
+| 2026-12-09 ↺ | carousel_album | Kasety, mewy i ozdoby z odzysku, a portfel zostaje | 2 | 0 | 0 | 1 | 185 | 0,03% | [link](https://www.instagram.com/p/DguU9KMnd9y/) |
+| 2026-12-08 ↺ | carousel_album | Bałwanek na Grochowie i wełniane nuty na Starówce  | 4 | 0 | 0 | 0 | 239 | 0,06% | [link](https://www.instagram.com/p/DgsgN-nGMX-/) |
+
+Publiczność zaangażowana: niedostępna (Instagram pokazuje ją od 100 zaangażowanych osób).
+
+Tabela postów obejmuje 21 dni, liczby narastające: ↺ post sprzed tego tygodnia (zmierzony ponownie), ⏳ post młodszy niż doba (liczby jeszcze rosną).
+
+ER = (polubienia + komentarze) / obserwujący. Wnioski dopisz pod tabelą, oddzielając je od liczb.
+
+**Wnioski (tylko dla Warszawy, interpretacja liczb wyżej):** Najlepszy post miesiąca to poniedziałkowe „Za darmo” z 21.12 (zasięg 1225, 11 udostępnień, 6 zapisów): konkretne rzeczy na dni przedświąteczne, w tym Wigilia, za 0 zł. To kolejny dowód, że darmowe propozycje na najbliższe dni niosą się najdalej, więc „Za darmo” 28.12 i 4.01 zostają w planie bez zmian. Pierwsza rolka wypuszczona automatem (26.12) miała zasięg 93 i zero reakcji. Jedna rolka w drugi dzień świąt to za mało, żeby ocenić test; ocena zgodnie z planem 18.01. Posty świąteczne 22–23.12 (357 i 190) zebrały mniej niż listopadowe, a obserwujących bez zmian (6985), co pasuje do sezonu, ale nie jest tu udowodnione.
+
 ## 2026-12-14 – 2026-12-21
 
 Obserwujący: **6985** (-4 od poprzedniego raportu; API follows_and_unfollows: FOLLOWER 6, NON_FOLLOWER 9), postów łącznie 273.
