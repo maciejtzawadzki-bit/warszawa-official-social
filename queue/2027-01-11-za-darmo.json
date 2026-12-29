@@ -1,0 +1,25 @@
+{
+  "id": "2027-01-11-za-darmo",
+  "date": "2027-01-11",
+  "time": "11:00",
+  "type": "carousel",
+  "status": "planned",
+  "rubric": "Za darmo",
+  "research": "research/2026-12-29.md",
+  "source": [
+    "https://kulturawilanow.pl/events/wyklad-otwarty-kreowanie-przestrzeni-fotografowanie-dziel-magdaleny-abakanowicz/",
+    "https://wck-wola.pl/repertuar/warszawa-tez-moja/",
+    "https://zoliborskidomkultury.pl/mal/wydarzenia/hej-koleda-bebnienie-i-brzekanie-na-zoliborskie-koledowanie/2027-01-16/",
+    "https://sdk.waw.pl/wydarzenia/rodzaj-wydarzenia/warsztaty/ornitologiczne-warsztaty-rodzinne-202701"
+  ],
+  "tags": ["@centrum_kultury_wilanow", "@wolskie.centrum.kultury", "@zoliborski.dom.kultury", "@sluzewski_domkultury"],
+  "collab": ["@zoliborski.dom.kultury", "@sluzewski_domkultury", "@wolskie.centrum.kultury"],
+  "slides": [
+    { "layout": "cover", "image": "media/zrodla/2027-01-11-bebenki.jpg", "tags": ["@zoliborski.dom.kultury"], "num": "4", "title": "rzeczy\nza darmo\nw Warszawie\n14–16.01" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-11-abakanowicz.jpg", "credit": "@centrum_kultury_wilanow", "tags": ["@centrum_kultury_wilanow"], "title": "jak się fotografuje Abakanowicz", "sub": "czw. 14.01, 18:00 · Stacja Wilanów · wstęp wolny" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-11-warszawa.jpg", "credit": "@wolskie.centrum.kultury", "tags": ["@wolskie.centrum.kultury"], "title": "Warszawa oczami cudzoziemców", "sub": "pt. 15.01, 18:00 · Wolska Mozaika · wstęp wolny" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-11-bebenki.jpg", "credit": "@zoliborski.dom.kultury", "tags": ["@zoliborski.dom.kultury"], "title": "bębenki na Żoliborskie Kolędowanie", "sub": "sob. 16.01, 11:00–13:00 · Marii Kazimiery 20 · 0 zł" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-11-ptaki.jpg", "credit": "@sluzewski_domkultury", "tags": ["@sluzewski_domkultury"], "title": "obrączkowanie ptaków i karmniki", "sub": "sob. 16.01, 9:00–11:00 · SDK · zapisy" }
+  ],
+  "caption": "Abakanowicz w obiektywie i ptaki z obrączką, bez biletu 🥁\n\n📷 Wykład otwarty „Kreowanie przestrzeni. Fotografowanie dzieł Magdaleny Abakanowicz”, opowiada fotograf Norbert Piwowarczyk, Stacja Wilanów, ul. Stanisława Kostki Potockiego 31: czw. 14.01, 18:00, wstęp wolny @centrum_kultury_wilanow\n\n🌍 Wernisaż wystawy „Warszawa też moja”: moje ulice na zdjęciach cudzoziemców, którzy tu mieszkają, Wolska Mozaika, ul. Wolska 46/48: pt. 15.01, 18:00, wstęp wolny @wolskie.centrum.kultury\n\n🥁 „Hej kolęda! Bębnienie i brzękanie”: proste instrumenty przed Żoliborskim Kolędowaniem, Miejsce Aktywności Lokalnej, ul. Marii Kazimiery 20/1: sob. 16.01, 11:00–13:00, dzieci z opiekunami, bezpłatnie i bez zapisów @zoliborski.dom.kultury\n\n🐦 Ornitologiczne warsztaty rodzinne: obrączkowanie ptaków o 9:00, potem robienie karmników (10:00 i 10:30), Służewski Dom Kultury, ul. Bacciarellego 2: sob. 16.01, dla rodzin z dziećmi od 6 lat, bezpłatnie, zapisy przez Strefę Zajęć od 4.01 @sluzewski_domkultury\n\nStyczeń jest długi, ale nie musi być drogi.\n\nFree in Warsaw this week: a talk on photographing Abakanowicz, a photo show of Warsaw seen by its foreign residents, a drum-making workshop for kids and a family bird-ringing morning.\n\n#warszawa #warszawaofficial"
+}
