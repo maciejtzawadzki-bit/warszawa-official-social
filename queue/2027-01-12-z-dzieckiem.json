@@ -1,0 +1,26 @@
+{
+  "id": "2027-01-12-z-dzieckiem",
+  "date": "2027-01-12",
+  "time": "18:00",
+  "type": "carousel",
+  "status": "planned",
+  "rubric": "Z dzieckiem",
+  "research": "research/2026-12-30.md",
+  "source": [
+    "https://bok.waw.pl/wydarzenia/coolturaki-architektura",
+    "https://teatrguliwer.pl/spektakl/jak-dziala-odkurzacz/",
+    "https://teatr-rampa.pl/spektakl/pippi/",
+    "https://teatrlalka.pl/pl/spektakle/doktor-dolittle-opowiesc-zwierzat",
+    "https://muzeumpragi.pl/wydarzenia/odkrywcy-pragi-praga-w-walizce/"
+  ],
+  "tags": ["@bialoleckiosrodekkultury", "@teatrguliwer", "@teatr_rampa", "@teatr_lalka", "@muzeum_pragi"],
+  "collab": ["@bialoleckiosrodekkultury", "@teatr_rampa", "@teatr_lalka"],
+  "slides": [
+    { "layout": "cover", "ig": "@teatr_lalka/DeUhBxaiCt7#3", "tags": ["@teatr_lalka"], "num": "4", "title": "pomysły\nz dzieckiem\n16–17.01" },
+    { "layout": "repost", "ig": "@bialoleckiosrodekkultury/DhGUO77iuK5", "credit": "@bialoleckiosrodekkultury", "tags": ["@bialoleckiosrodekkultury"], "title": "festiwal architektury dla dzieci", "sub": "sob.–nd. 10:00–15:15 · BOK, Białołęka · za darmo" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-12-odkurzacz.jpg", "credit": "@teatrguliwer", "tags": ["@teatrguliwer"], "title": "teatr cieni i warsztat o odkurzaczu", "sub": "sob. 13:00, nd. 16:00 · Teatr Guliwer · 51 zł" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-12-pippi.jpg", "credit": "@teatr_rampa", "tags": ["@teatr_rampa"], "title": "Pippi Pończoszanka na Targówku", "sub": "sob. i nd. 15:00 · Teatr Rampa · 60–90 zł" },
+    { "layout": "repost", "ig": "@teatr_lalka/DeUhBxaiCt7#3", "credit": "@teatr_lalka", "tags": ["@teatr_lalka"], "title": "Doktor Dolittle i gadające zwierzęta", "sub": "sob. 17:00, nd. 12:00 i 15:00 · Teatr Lalka · 60 zł" }
+  ],
+  "caption": "Pippi na Targówku i Dolittle w Pałacu, ferie jeszcze nie, a weekend już tak 🦜\n\n🏛️ Festiwal Coolturaki | Architektura w Białołęckim Ośrodku Kultury, ul. van Gogha 1 i Głębocka 66: sob. 16.01 i nd. 17.01, 10:00–15:15, dla dzieci 5–12 lat z opiekunami, cały festiwal za darmo; na warsztaty zapisy w kasach BOK od 2.01, strefa animacji 11:00–14:30 bez zapisów @bialoleckiosrodekkultury\n\n🔦 „Jak działa odkurzacz?”, pół godziny teatru cieni i godzina warsztatu, Teatr Guliwer, Scena Liliput, ul. Różana 16: sob. 16.01, 13:00 i nd. 17.01, 16:00, od 4 lat, 51 zł @teatrguliwer\n\n🎀 „Pippi” w Teatrze Rampa, ul. Kołowa 20: sob. 16.01 i nd. 17.01, 15:00, od 5 lat, 60–90 zł @teatr_rampa\n\n🦜 „Doktor Dolittle. Opowieści zwierząt” w Teatrze Lalka, Pałac Kultury i Nauki: sob. 16.01, 17:00, nd. 17.01, 12:00 i 15:00, od 8 lat, 60 zł, ulgowy 55 zł @teatr_lalka\n\nW niedzielę o 10:30 jeszcze rodzinne warsztaty „Odkrywcy Pragi. Praga w walizce” w Muzeum Warszawskiej Pragi, ul. Targowa 50/52, wiek 7–12 lat razem z dorosłym, 10 zł, z rezerwacją @muzeum_pragi\n\nWith kids in Warsaw on 16–17 January: a free architecture festival for children in Białołęka, a shadow-theatre workshop at Teatr Guliwer, Pippi at Teatr Rampa and Doctor Dolittle at Teatr Lalka.\n\n#warszawa #warszawaofficial"
+}
