@@ -1,0 +1,57 @@
+{
+  "id": "2027-01-01-4-pomysly-na-weekend",
+  "date": "2027-01-01",
+  "type": "reel",
+  "rubric": "Weekend u mnie",
+  "research": "research/2027-01-01.md",
+  "source": [
+    "https://muzeumwarszawy.pl/szczurek-jurek-i-tajemnice-pragi-gra/",
+    "https://muzeumpragi.pl/wizyta/",
+    "https://kinomuranow.pl/film/koncert-sylwestrowy-z-berlinskiej-filharmonii",
+    "https://teatrlalka.pl/pl/kalendarz?miesiac=2027-01",
+    "https://teatr-rampa.pl/spektakl/osiecka-dzikosc-serca/"
+  ],
+  "tags": [
+    "@muzeum_pragi",
+    "@kinomuranow",
+    "@teatr_lalka",
+    "@teatr_rampa"
+  ],
+  "collab": [
+    "@muzeum_pragi",
+    "@teatr_rampa"
+  ],
+  "slides": [
+    {
+      "layout": "place",
+      "image": "media/zrodla/2027-01-02-osiecka.jpg",
+      "title": "4 pomysły\nna weekend",
+      "sub": "2–3.01"
+    },
+    {
+      "layout": "place",
+      "image": "media/zrodla/2027-01-02-szczurek.png",
+      "title": "gra ze Szczurkiem Jurkiem",
+      "sub": "sob.–nd. 10–18 · Targowa 50/52 · od 10 zł"
+    },
+    {
+      "layout": "place",
+      "image": "media/zrodla/2027-01-02-berlin.jpg",
+      "title": "Filharmonicy Berlińscy w kinie",
+      "sub": "nd. 11:30 · Kino Muranów · 48 zł"
+    },
+    {
+      "layout": "place",
+      "image": "media/zrodla/2027-01-02-niteczka.jpg",
+      "title": "„Krawiec Niteczka” w Lalce",
+      "sub": "sob. 17:00, nd. 12:00 · PKiN · 60 zł"
+    },
+    {
+      "layout": "place",
+      "image": "media/zrodla/2027-01-02-osiecka.jpg",
+      "title": "„Osiecka. Dzikość serca”",
+      "sub": "sob. 19:00, nd. 17:00 · Rampa · 100–150 zł"
+    }
+  ],
+  "caption": "Szczurek z mapą, Berlin w Muranowie i Osiecka w Rampie 🎻\n\n🐀 Gra rodzinna „Szczurek Jurek i tajemnice Pragi”, Muzeum Warszawskiej Pragi, Targowa 50/52: sob.–nd. 10:00–18:00, 6–12 lat, w cenie biletu od 10 zł @muzeum_pragi\n\n🎻 Koncert sylwestrowy Filharmoników Berlińskich na ekranie, Kino Muranów, Andersa 5: nd. 11:30, 48 zł @kinomuranow\n\n🧵 „Krawiec Niteczka” z muzyką Turnaua, Teatr Lalka, Pałac Kultury: sob. 17:00, nd. 12:00, od 4 lat, 60 zł @teatr_lalka\n\n🎭 „Osiecka. Dzikość serca”, Teatr Rampa, Kołowa 20: sob. 19:00, nd. 17:00, od 15 lat, 100–150 zł @teatr_rampa\n\nThis weekend in Warsaw: a family game at the Praga Museum, the Berlin Phil New Year's concert on screen, a puppet show at Teatr Lalka and Osiecka at Teatr Rampa.\n\n#warszawa #warszawaofficial"
+}
