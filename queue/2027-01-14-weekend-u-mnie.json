@@ -1,0 +1,28 @@
+{
+  "id": "2027-01-14-weekend-u-mnie",
+  "date": "2027-01-14",
+  "time": "18:00",
+  "type": "carousel",
+  "status": "planned",
+  "rubric": "Weekend u mnie",
+  "research": "research/2027-01-02.md",
+  "source": [
+    "https://bok.waw.pl/wydarzenia/seans-filmowy-dla-rodzicow-josephine",
+    "https://zoliborskidomkultury.pl/fort-sokolnickiego/wydarzenia/scena-familijna-las-interaktywne-sluchowisko-teatralne/2027-01-16/",
+    "https://wck-wola.pl/repertuar/janusz-radek/",
+    "https://alternatywy.art/karnawalowy-muzyczny-szal-minikoncert-rodzinny-zespolu-projekt-muzyka-w-skladzie-ola-korpak-jan-korpak-i-kuba-bruszewski/",
+    "https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/",
+    "https://muzeumpragi.pl/wydarzenia/guided-tour-in-english-history-of-praga-in-three-buildings-permanent-exhibition-7/"
+  ],
+  "tags": ["@bialoleckiosrodekkultury", "@zoliborski.dom.kultury", "@wolskie.centrum.kultury", "@alternatywy.art", "@operanarodowa", "@muzeum_pragi"],
+  "collab": ["@zoliborski.dom.kultury", "@bialoleckiosrodekkultury", "@wolskie.centrum.kultury"],
+  "slides": [
+    { "layout": "cover", "image": "media/zrodla/2027-01-14-las.jpg", "tags": ["@zoliborski.dom.kultury"], "num": "5", "title": "pomysłów\nna weekend\nw Warszawie\n15–17.01" },
+    { "layout": "repost", "ig": "@bialoleckiosrodekkultury/Dhk7-s-i16Q", "credit": "@bialoleckiosrodekkultury", "tags": ["@bialoleckiosrodekkultury"], "title": "kino dla rodziców, dzieci pod opieką", "sub": "pt. 15.01, 18:00 · BOK, van Gogha 1 · 21/18 zł" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-14-las.jpg", "credit": "@zoliborski.dom.kultury", "tags": ["@zoliborski.dom.kultury"], "title": "słuchowisko „Las” na poduszkach", "sub": "sob. 12:00 · Fort Sokolnickiego · 20 zł" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-14-radek.jpg", "credit": "@wolskie.centrum.kultury", "tags": ["@wolskie.centrum.kultury"], "title": "Janusz Radek na noworoczny wieczór", "sub": "sob. 17:00 · Dom Społeczny, Obozowa 85 · 40 zł" },
+    { "layout": "repost", "ig": "@alternatywy.art/DhiIpN3DLFZ", "credit": "@alternatywy.art", "tags": ["@alternatywy.art"], "title": "karnawałowy minikoncert dla maluchów", "sub": "sob. 12:00 · Alternatywy · 40 zł · 0–8 lat" },
+    { "layout": "repost", "image": "media/zrodla/2027-01-14-katia.jpg", "credit": "@operanarodowa", "tags": ["@operanarodowa"], "title": "premiera „Katii Kabanowej” Janáčka", "sub": "nd. 18:00 · Teatr Wielki · napisy PL i EN" }
+  ],
+  "caption": "Co u mnie w weekend? Las na poduszkach i Janáček w Wielkim 🎶\n\n🎬 Seans dla rodziców „Josephine” w Białołęckim Ośrodku Kultury, ul. van Gogha 1: pt. 15.01, 18:00, film od 15 lat, 21 zł, ulgowy 18 zł; w tym czasie opieka nad dziećmi 3–8 lat, z zapisem w kasie, telefonicznie albo mailem @bialoleckiosrodekkultury\n\n🌲 „Las”, interaktywne słuchowisko teatralne na poduszkach, Fort Sokolnickiego, ul. Czarnieckiego 51: sob. 16.01, 12:00, od 4 lat, 20 zł, bilet ma każdy widz, także rodzic @zoliborski.dom.kultury\n\n🎤 Janusz Radek, noworoczny koncert kameralny, Dom Społeczny WCK, ul. Obozowa 85: sob. 16.01, 17:00, 40 zł @wolskie.centrum.kultury\n\n🎺 „Karnawałowy muzyczny szał!”, minikoncert rodzinny zespołu Projekt Muzyka, UCK Alternatywy, ul. Indiry Gandhi 9: sob. 16.01, 12:00, dla dzieci 0–8 lat, 40 zł, bilet ma też opiekun @alternatywy.art\n\n🎭 Premiera „Katii Kabanowej” Janáčka w reżyserii Kornéla Mundruczó, Teatr Wielki – Opera Narodowa, pl. Teatralny 1: nd. 17.01, 18:00, po czesku z napisami po polsku i angielsku, 55–460 zł @operanarodowa\n\nW niedzielę o 12:30 jeszcze oprowadzanie po angielsku „History of Praga in three buildings” w Muzeum Warszawskiej Pragi, ul. Targowa 50/52, 15 zł, ulgowy 10 zł @muzeum_pragi\n\nSobota w południe: las na poduszkach czy minikoncert na Ursynowie, co wybieracie?\n\nThis weekend in Warsaw: a parents' film night with childcare, an interactive audio play for kids in Fort Sokolnickiego, Janusz Radek live in Wola, a carnival concert for little ones and the premiere of Janáček's Katya Kabanova with English surtitles, plus an English guided tour at the Praga Museum.\n\n#warszawa #warszawaofficial"
+}
